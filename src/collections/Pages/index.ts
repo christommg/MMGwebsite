@@ -7,6 +7,7 @@ import { CallToAction } from '../../blocks/CallToAction/config'
 import { Content } from '../../blocks/Content/config'
 import { FormBlock } from '../../blocks/Form/config'
 import { MediaBlock } from '../../blocks/MediaBlock/config'
+import { mmgBlocks } from '../../blocks/mmg/configs'
 import { hero } from '@/heros/config'
 import { slugField } from 'payload'
 import { populatePublishedAt } from '../../hooks/populatePublishedAt'
@@ -72,7 +73,7 @@ export const Pages: CollectionConfig<'pages'> = {
             {
               name: 'layout',
               type: 'blocks',
-              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock],
+              blocks: [...mmgBlocks, CallToAction, Content, MediaBlock, Archive, FormBlock],
               required: true,
               admin: {
                 initCollapsed: true,
@@ -98,6 +99,11 @@ export const Pages: CollectionConfig<'pages'> = {
             }),
 
             MetaDescriptionField({}),
+            {
+              name: 'noindex',
+              type: 'checkbox',
+              label: 'Hide this page from search engines (noindex)',
+            },
             PreviewField({
               // if the `generateUrl` function is configured
               hasGenerateFn: true,
@@ -118,6 +124,15 @@ export const Pages: CollectionConfig<'pages'> = {
       },
     },
     slugField(),
+    {
+      name: 'parentPath',
+      type: 'text',
+      admin: {
+        position: 'sidebar',
+        description:
+          'Optional parent folder, e.g. "join_our_team" puts this page at /join_our_team/<slug>/.',
+      },
+    },
   ],
   hooks: {
     afterChange: [revalidatePage],

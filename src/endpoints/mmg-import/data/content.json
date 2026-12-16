@@ -1,0 +1,3317 @@
+{
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "meta": {
+    "title": "Caribbean Advertising & Digital Agency | Monster Media Group",
+    "description": "Data-driven advertising, web design, social media and digital ads for Caribbean brands. A Trinidad-based agency trusted by leading Caribbean brands and government bodies."
+   },
+   "layout": [
+    {
+     "type": "heroSlider",
+     "slides": [
+      {
+       "heading": "INTEGRATED WEBSITES",
+       "subheading": "Sell your product/service online",
+       "buttonLabel": "I want a website!",
+       "buttonLink": "/web-development/",
+       "image": "https://monstermediagroup.com/wp-content/uploads/2026/12/Home-website-service.webp",
+       "imageAlt": "INTEGRATED WEBSITES"
+      },
+      {
+       "heading": "WHERE DATA & CREATIVITY MEET",
+       "subheading": "Let your data drive your next step",
+       "buttonLabel": "I need digital media!",
+       "buttonLink": "/data-science/",
+       "image": "https://monstermediagroup.com/wp-content/uploads/2026/12/Home-Data-Creativity-meet-service2.webp",
+       "imageAlt": "WHERE DATA & CREATIVITY MEET"
+      },
+      {
+       "heading": "DIGITAL FOOTPRINT",
+       "subheading": "Create a digital journey for your product/service",
+       "buttonLabel": "I need digital media!",
+       "buttonLink": "/digital/",
+       "image": "https://monstermediagroup.com/wp-content/uploads/2026/12/Home-Digital-Media-service.webp",
+       "imageAlt": "DIGITAL FOOTPRINT"
+      },
+      {
+       "heading": "ESTABLISH SOCIAL MEDIA PRESENCE",
+       "subheading": "Get help to use social media as a marketing tool",
+       "buttonLabel": "I want help with social media!",
+       "buttonLink": "/social-media-management/",
+       "image": "https://monstermediagroup.com/wp-content/uploads/2026/12/Home-Social-Media-service2.webp",
+       "imageAlt": "ESTABLISH SOCIAL MEDIA PRESENCE"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "small",
+     "anchor": "about",
+     "heading": "Advertising & Digital Marketing Agency in the Caribbean"
+    },
+    {
+     "type": "expertiseGrid",
+     "heading": "OUR EXPERTISE",
+     "intro": "Whether you’re looking for a newspaper ad, a fast and functional website, or an integrated digital campaign that stretches the bounds of your own imagination, nothing is too fanciful for us to produce.",
+     "items": [
+      {
+       "title": "Brand Strategy and Positioning",
+       "tagline": "The ‘why’ behind your brand’s existence",
+       "text": "A successful marketing strategy, whether B2B or B2C, integrates short-term marketing efforts into a long-term plan to nurture brand awareness and sustainable growth. We craft powerful brand strategies that define your unique identity and propel your brand to new heights.",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy and Positioning icon"
+      },
+      {
+       "title": "Social Media Management",
+       "tagline": "Engaging your people",
+       "text": "We help you show your customers who you are and who you want to be while learning who they perceive you to be.",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media Management icon"
+      },
+      {
+       "title": "Digital Advertising",
+       "tagline": "Target your story digitally",
+       "text": "Online advertising is the new frontier. We help you drive traffic from around the world to your online presence. Better yet, it helps to make informed marketing decisions.",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "title": "Advertising",
+       "tagline": "Creating your story",
+       "text": "Design is not just about making you look good; it’s about crafting memorable stories using words, visuals, and smart strategy. We work closely with you through every stage of the process to develop your story.",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "title": "E-Commerce & Web Development",
+       "tagline": "Telling your story",
+       "text": "Welcome home! Your website is the digital extension of your company where you can receive guests on their own turf. We create your digital home with you, a place for your story to live.",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "E-Commerce & Web Development icon"
+      },
+      {
+       "title": "App Development",
+       "tagline": "Being everywhere",
+       "text": "Apps have made it quick and easy to connect. We will put you at your customer’s fingertips anywhere they go with an app tailored to your needs.",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "title": "Data Science",
+       "tagline": "Working smarter",
+       "text": "Data science is the process of examining the data produced by your company to uncover hidden patterns and correlations. We will help you extract and analyse the information you need to improve your business processes and marketing strategies.",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "title": "Public Relations & Event Management",
+       "tagline": "Shape, Build, Create",
+       "text": "By working in tandem, Public Relations and Event Management strategies effectively shape brand perception, build lasting relationships, and create impactful experiences that leave a lasting impression on audiences.",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "Public Relations & Event Management icon"
+      },
+      {
+       "title": "Digital Transformation",
+       "tagline": "Innovation, Efficiency, Growth",
+       "text": "This encapsulates the idea of fundamentally changing an organization with technology to achieve success in the digital era.",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "quoteBanner",
+     "quote": "Empowering brands with AI-driven insights and augmented creativity, we transform ideas into impactful, data-inspired campaigns that shape the future of marketing.",
+     "author": "Christopher Dixon, BA, MBA, LLM",
+     "role": "CEO, Monster Media Group",
+     "background": "https://monstermediagroup.com/wp-content/uploads/2020/11/parallax8.jpg"
+    },
+    {
+     "type": "teamGallery",
+     "anchor": "team",
+     "heading": "GET TO KNOW US",
+     "intro": "We are designers, coders, wordsmiths, strategists, consultants, and marketing pros, but mostly, we are idea makers.",
+     "members": [
+      {
+       "name": "Christopher",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/1.jpg"
+      },
+      {
+       "name": "Carolyn",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/5.jpg"
+      },
+      {
+       "name": "The Crew",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/6.jpg"
+      },
+      {
+       "name": "The Crew",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/2.jpg"
+      },
+      {
+       "name": "Dwight",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/4.jpg"
+      },
+      {
+       "name": "Nabeel",
+       "photo": "https://monstermediagroup.com/wp-content/uploads/2020/11/3.jpg"
+      }
+     ]
+    },
+    {
+     "type": "processSteps",
+     "anchor": "services",
+     "heading": "OUR WINNING FORMULA",
+     "intro": "We work hand-in-hand with you, taking you from strategy and planning to concept design and production. Our partnership approach helps us to achieve smarter solutions and better results.",
+     "steps": [
+      {
+       "title": "BRIEF",
+       "tagline": "Getting to know you.",
+       "text": "We discuss your objectives, brand and budget to create your foundation."
+      },
+      {
+       "title": "RESEARCH",
+       "tagline": "Assessing your environment.",
+       "text": "We collect and analyse data to gain a deeper understanding of your needs."
+      },
+      {
+       "title": "STRATEGISE",
+       "tagline": "Plotting your course.",
+       "text": "We create a plan that outlines the how, what, where and when of your story, and with whom we are trying to share it."
+      },
+      {
+       "title": "FORMULATE",
+       "tagline": "Brief + Research + Strategy.",
+       "text": "We connect the dots, transforming your brand story into compelling visuals and experiences."
+      },
+      {
+       "title": "PROOF",
+       "tagline": "Your voice is important.",
+       "text": "We listen to your feedback to ensure we’ve come up with the perfect plan."
+      },
+      {
+       "title": "DEVELOPMENT",
+       "tagline": "The rubber hits the road.",
+       "text": "We put our plan into action and make your story public."
+      },
+      {
+       "title": "SUPPORT",
+       "tagline": "One more thing!",
+       "text": "We go that extra step with you, performing maintenance and analysis to keep your story going strong."
+      }
+     ]
+    },
+    {
+     "type": "quoteBanner",
+     "quote": "Out of the box? The box doesn’t exist.",
+     "author": "Carolyn Chu Fook",
+     "role": "Creative Director, Monster Media Group",
+     "background": "https://monstermediagroup.com/wp-content/uploads/2020/11/parallax5-1.jpg"
+    },
+    {
+     "type": "portfolioGrid",
+     "anchor": "portfolio",
+     "heading": "WHAT WE'VE CREATED",
+     "intro": "Here’s a peek at some of our work."
+    },
+    {
+     "type": "clientLogos",
+     "heading": "Clients Who Trust Us",
+     "logos": [
+      {
+       "name": "rbl",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/RBL.png"
+      },
+      {
+       "name": "sunshine",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/sunshine.png"
+      },
+      {
+       "name": "angostura",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/angostura.png"
+      },
+      {
+       "name": "pmi",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/PMI.png"
+      },
+      {
+       "name": "holidayinn",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/holidayinn.png"
+      },
+      {
+       "name": "amplia",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/AMPLIA.png"
+      },
+      {
+       "name": "carib",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/carib.png"
+      },
+      {
+       "name": "massymotors",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/MassyMotors.png"
+      },
+      {
+       "name": "hbo",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/HBOMAX.png"
+      },
+      {
+       "name": "espn",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/espn.png"
+      },
+      {
+       "name": "stars",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/Star-Premium.png"
+      },
+      {
+       "name": "echmb",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/echmb.png"
+      },
+      {
+       "name": "imax",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/imax.png"
+      },
+      {
+       "name": "agostini",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/agostini.png"
+      },
+      {
+       "name": "ci",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/ci.png"
+      },
+      {
+       "name": "tourismtt",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/tourismtt.png"
+      },
+      {
+       "name": "mtca",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/mtca.png"
+      },
+      {
+       "name": "ptec",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/ptec.png"
+      },
+      {
+       "name": "mns",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/mnslogo.png"
+      },
+      {
+       "name": "pths",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/pths.png"
+      },
+      {
+       "name": "pys",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/pys.png"
+      },
+      {
+       "name": "CFC",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/CFC.png"
+      },
+      {
+       "name": "becu",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/becu.png"
+      },
+      {
+       "name": "tribe",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/tribe.png"
+      },
+      {
+       "name": "yuma",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/yuma.png"
+      },
+      {
+       "name": "abil",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/abil.png"
+      },
+      {
+       "name": "denny",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/denny.png"
+      },
+      {
+       "name": "CDA",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/CDA.png"
+      },
+      {
+       "name": "mbenz",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/m-benz.png"
+      },
+      {
+       "name": "POS",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/POS.png"
+      },
+      {
+       "name": "CED",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/CED.png"
+      },
+      {
+       "name": "ODB",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/ODB.png"
+      },
+      {
+       "name": "CSC",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/CSC.png"
+      },
+      {
+       "name": "FLAV",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/FLAV.png"
+      },
+      {
+       "name": "colfire",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/colfire.png"
+      },
+      {
+       "name": "fcis",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/FCIS.png"
+      },
+      {
+       "name": "nlcb",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/nlcb.png"
+      },
+      {
+       "name": "anands",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/anands.png"
+      },
+      {
+       "name": "beacon",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/Beacon.png"
+      },
+      {
+       "name": "mdcum",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/MDCUM.png"
+      },
+      {
+       "name": "mic",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/mic.png"
+      },
+      {
+       "name": "mt",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/mt.png"
+      },
+      {
+       "name": "gcb",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/gcb.png"
+      },
+      {
+       "name": "nfm",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/nfm.png"
+      },
+      {
+       "name": "charles",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/charles.png"
+      },
+      {
+       "name": "redxpress",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/REDXPRESS.png"
+      },
+      {
+       "name": "solera",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/Solera.png"
+      },
+      {
+       "name": "zoom",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/zoom.png"
+      },
+      {
+       "name": "51",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/51.png"
+      },
+      {
+       "name": "columbus",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/columbus.png"
+      },
+      {
+       "name": "devon",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/devon.png"
+      },
+      {
+       "name": "flow",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/flow.png"
+      },
+      {
+       "name": "hdc",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/hdc.png"
+      },
+      {
+       "name": "hsmdt",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/hsmdt.png"
+      },
+      {
+       "name": "maco",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/maco.png"
+      },
+      {
+       "name": "massyfinance",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/massyfinance.png"
+      },
+      {
+       "name": "mtest",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/mtest.png"
+      },
+      {
+       "name": "nedco",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/nedco.png"
+      },
+      {
+       "name": "otsl",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/OTSL.png"
+      },
+      {
+       "name": "paramount",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/paramount.png"
+      },
+      {
+       "name": "petrotrin",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/petrotrin.png"
+      },
+      {
+       "name": "pollonais",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/Pollonais.png"
+      },
+      {
+       "name": "sportt",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/sportt.png"
+      },
+      {
+       "name": "stcic",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/stcic.png"
+      },
+      {
+       "name": "stephenames",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/StephenAmes.png"
+      },
+      {
+       "name": "universal",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/universal.png"
+      },
+      {
+       "name": "tis",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/TIS.png"
+      },
+      {
+       "name": "betahomes",
+       "logo": "https://monstermediagroup.com/wp-content/themes/mmg/assets/images/clients/betahomes.png"
+      }
+     ]
+    },
+    {
+     "type": "testimonials",
+     "heading": "WHAT THEY'RE SAYING",
+     "background": "https://monstermediagroup.com/wp-content/uploads/2020/11/parallax7-1.jpg",
+     "items": [
+      {
+       "quote": "We had serious challenges in getting previously contracted web development companies to deliver a modern and dynamic website to match our company’s vision and online needs due to the complexity of the brand architecture and the multifaceted scope of this project. We approached Monster Media in 2013 and they quickly rose to the challenge to solve our dilemma. They worked assiduously to manage a steady stream of requirements for this mammoth project and deliver an exciting and functional site that portrays every part of the MovieTowne experience and works seamlessly with our international affiliate providers. Best of all, our customers love the result!",
+       "name": "Louanna Borde",
+       "role": "Marketing Director, MovieTowne"
+      },
+      {
+       "quote": "We have been working with Monster Media for over seven years and they’ve been instrumental in the success of many projects ranging from traditional advertising and branding to creating our website and breaching the world of New Media. By focusing on helping us create an identity for Flavorite Foods Limited and raise brand awareness, Monster Media has been a key player in the growth of our company through expansion of our distribution channels and increased sales.",
+       "name": "Keenon Roper",
+       "role": "Marketing Manager, Flavorite Foods Limited"
+      },
+      {
+       "quote": "After reading about Christopher Dixon we engaged his company to develop a multilingual corporate website. They did all the research, devised a strategy and produced an online presence to meet our needs. We have been working together for eight years and we’re happy to stick with Monster Media to develop our current projects.",
+       "name": "Christopher Lok Jack",
+       "role": "New Business Development Manager, ABIL"
+      },
+      {
+       "quote": "We needed a reliable and experienced company to maintain our Corporate Websites. The team at Monster Media proved themselves by producing a site that met our needs and we’ve continued to contract their services for projects across the digital space.",
+       "name": "Giselle Laronde-West",
+       "role": "Corporate Communications Manager, Angostura"
+      },
+      {
+       "quote": "Monster Media continues to share the vision of the HDC brand which is customer focused, structured with a strategic objective.",
+       "name": "Rory Moses",
+       "role": "Housing Development Corporation"
+      }
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about how we work, what we offer and how we use data to get results.",
+     "items": [
+      {
+       "question": "What does Monster Media Group do?",
+       "answer": "Monster Media Group is a data-driven advertising and digital marketing agency based in Maraval, Trinidad and Tobago. We provide strategy and data-driven analytics, Caribbean market strategy for international brands, advertising campaigns, websites and apps, social media and digital ads, branding, PR and events. We also help brands appear in AI search answers, sell through WhatsApp with AI chat agents, and run Caribbean influencer campaigns."
+      },
+      {
+       "question": "Do you work with businesses outside Trinidad and Tobago?",
+       "answer": "Yes. We work with brands across the Caribbean, North America, Central America and Europe. Our team plans campaigns, websites and social media for each market’s audience and manages projects remotely."
+      },
+      {
+       "question": "What makes Monster Media Group different from other Caribbean agencies?",
+       "answer": "Deep Caribbean market knowledge, 16 years of experience, and data behind every decision. Through Strategy Development, we build a clear plan from research into your audience, market and past results. Through Strategy Stewardship, we stay with you to measure, adjust and keep every campaign on course. Our in-house data science team predicts what will work before we create anything, which is why leading Caribbean brands and government bodies trust us."
+      },
+      {
+       "question": "How do I start a project with Monster Media Group?",
+       "answer": "Send us a short brief about your goals. We’ll learn about your business and send you a proposal. Your first consultation is free.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      },
+      {
+       "question": "How does Monster Media Group use data in advertising and creative work?",
+       "answer": "We use data at every stage. Before a campaign, we analyse your audience, market and past results to choose the message, channels and budget. During it, we track performance and adjust. Afterwards, we report what worked so the next idea is even stronger."
+      },
+      {
+       "question": "Can you adapt international campaigns for Caribbean markets?",
+       "answer": "Yes. We develop strategy for individual Caribbean markets and adapt international brands’ creative and strategy to fit them. We use local data and insight into each island’s audience, language, culture and media habits, so a global campaign feels local and performs in Trinidad and Tobago and across the region."
+      },
+      {
+       "question": "Can you help my brand show up in ChatGPT and Google AI answers?",
+       "answer": "Yes. We optimise your website and online presence so AI assistants such as ChatGPT, Perplexity and Google AI Overviews can find, understand and recommend your brand. This is called AI search optimisation, or GEO. We test which questions your buyers ask, track whether your brand appears, and improve your content until it does."
+      },
+      {
+       "question": "Can you set up WhatsApp for selling and customer service?",
+       "answer": "Yes. We set up WhatsApp Business with your product catalogue, automated replies and AI chat agents that answer questions and take orders around the clock. We also run click-to-WhatsApp ads on Facebook and Instagram, so customers can go from an ad straight into a chat with your business."
+      },
+      {
+       "question": "Do you run influencer and creator campaigns in the Caribbean?",
+       "answer": "Yes. We plan and manage paid creator programmes with Caribbean influencers, including Carnival campaigns and campaigns that reach the diaspora abroad. We choose creators using audience data, agree clear goals, and measure reach, engagement and sales like any other paid channel."
+      }
+     ]
+    },
+    {
+     "type": "contactForm",
+     "heading": "LET'S TALK",
+     "intro": "The best way to start is to get to know you and what you represent.",
+     "interests": [
+      "Advertising",
+      "Social Media",
+      "Data Science",
+      "Speciality",
+      "Web Development",
+      "App Development",
+      "Digital Advertising"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "advertising-services",
+   "title": "Advertising",
+   "meta": {
+    "title": "Advertising Agency Trinidad & Tobago | Monster Media Group",
+    "description": "Print, radio, TV, outdoor and digital campaigns built on data and great creative. Full-service advertising for brands across the Caribbean.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "ADVERTISING",
+     "subheading": "Our experienced graphic artists, visual communicators, and wordsmiths will create compelling stories for your brand."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Visual Identity",
+     "paragraphs": [
+      "Your story starts with developing your identity. Build a powerful brand identity that sets you apart. From custom logo design and professional letterheads to digital business cards with lead capture, engaging infographics, eye-catching signage, and comprehensive brand manuals—we create everything you need to establish a strong, memorable presence. Start telling your story today."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/corporate-id.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Corporate Communications",
+     "paragraphs": [
+      "Bring your customer deeper into your story. Boost engagement and brand loyalty with high-impact marketing materials. At Monster Media we design brochures, flyers, annual reports, magazines, and calendars that captivate your audience. Our digital solutions, including eNewsletters and eBlasts, keep your customers informed and engaged. Need expert copywriting, editing, crisis management, or content creation? We craft compelling messages that transform customers into lifelong brand advocates."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/publishing.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "360° Campaigns (OOH, ATL, BTL, TIL)",
+     "paragraphs": [
+      "Let’s take this story to the streets! At Monster Media, we craft tailored marketing strategies that ensure your brand gets noticed. From print and press to radio, TV commercials (TVC), billboards, digital media, events, and promotions, we help you find the perfect mix of innovative ideas and marketing solutions. Our expertise ensures your message cuts through the noise and reaches the right audience. Let us create a powerful, multi-channel approach that amplifies your voice and drives results. Discover the ideal blend of creativity and strategy to make sure your brand is heard loud and clear."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/campaign.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Traditional Media Buying",
+     "paragraphs": [
+      "Plotting the right course.",
+      "A well-planned traditional media campaign can be the key to reaching the right audience at the right time. From TV and radio to print and out-of-home advertising, every platform plays a role in building brand awareness and driving engagement.",
+      "With expert planning, scheduling, and optimization, a strategic approach ensures that your message is seen and heard where it matters most. Partnering with the right agency, like Monster Media, means not only seamless execution but also data-driven insights that maximize your return on investment.",
+      "Let’s craft a media strategy that aligns with your goals and delivers meaningful results."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/media-buying-1.jpg"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our advertising services and campaigns.",
+     "items": [
+      {
+       "question": "What advertising services do you offer in Trinidad and Tobago?",
+       "answer": "We offer full-service advertising: print, press, radio, TV commercials, billboards and outdoor, digital media, events and promotions. We also design visual identities, brochures, annual reports and e-newsletters, so one team handles your whole campaign across the Caribbean."
+      },
+      {
+       "question": "What is a 360° campaign?",
+       "answer": "A 360° campaign carries one message across every channel your customers use, including TV, radio, print, outdoor, social media and online ads. We plan the right mix for your budget and audience so each channel supports the others."
+      },
+      {
+       "question": "Can you handle both creative and media buying?",
+       "answer": "Yes. Our designers, copywriters and media planners create the campaign, and we buy TV, radio, print, outdoor and digital media directly for you, so one team handles everything."
+      },
+      {
+       "question": "How do you measure if an advertising campaign worked?",
+       "answer": "We agree on clear goals before launch, such as reach, leads or sales, then track results through the campaign and report on them. Data from each campaign helps us improve the next one.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "social-media-management",
+   "title": "Social Media Management",
+   "meta": {
+    "title": "Social Media Management Trinidad & Caribbean | Monster Media",
+    "description": "Strategy, content creation and community management that grow Caribbean brands on Instagram, Facebook and TikTok. Get a data-driven social plan.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "SOCIAL MEDIA MANAGEMENT",
+     "subheading": "Our Social Media Engagement & Content Strategist analyze your platforms, identify opportunities, and helps you tell your story to the right generation"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Strategy",
+     "paragraphs": [
+      "Setting clear and measurable goals. At Monster Media, we specialize in optimizing your social media presence to drive growth and success. Our expert team conducts in-depth analyses of your social media platforms, identifying your company’s strengths, weaknesses, opportunities, threats (SWOT), and key areas for development.",
+      "Let us help you unlock your brand’s full potential with actionable insights and tailored strategies. Partner with Monster Media to transform your social media into a powerful tool for engagement, growth, and measurable results."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/content.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Content Creation and Curation",
+     "paragraphs": [
+      "Bring your story to life in the dynamic world where social media is the new standard. At Monster Media, we create targeted social media strategies for every generation. From Facebook, Instagram, and TikTok to LinkedIn, YouTube, and emerging platforms like BlueSky, we craft messages that resonate. Whether engaging Baby Boomers, Gen X, Millennials, Gen Z, Gen Alpha, or Gen Beta, we deliver tailored content for maximum impact.",
+      "Let us help you connect with the right audience and drive results. Elevate your social media presence with our generational marketing expertise."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/content-2.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Monitoring (Community Management) Listening",
+     "paragraphs": [
+      "Engage, listen and respond with how your fans interpret your story. At Monster Media, we specialize in transforming your social media presence into a powerful growth engine. From boosting likes, shares, and saves to optimizing DMs, tags, and reposts, we help you harness every interaction to its fullest potential. Let us create strategies that amplify engagement, expand your reach, and drive measurable results. Elevate your online impact with our expertise and unlock the true power of your digital presence."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/monitoring-1.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Analysis / Analytics and Reporting",
+     "paragraphs": [
+      "Find out how it’s working for you. At Monster Media, we turn data into results with our Analysis, Analytics, and Reporting services. We analyze insights, location, target audiences, post reach, trends, and demographics to help you make informed decisions. Let us optimize your strategy for maximum engagement and measurable success. Elevate your marketing with data-driven solutions."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/analysis.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Influencer Marketing",
+     "paragraphs": [
+      "Finding the right fit for your brand. Boost your brand’s reach with Influencer Marketing & Reporting. We connect you with authentic influencers to amplify brand awareness, drive engagement, and build loyal micro-communities. Align your brand with trusted voices that resonate with your target audience and deliver measurable results."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/influencer.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our social media management.",
+     "items": [
+      {
+       "question": "What does your social media management include?",
+       "answer": "It includes a social media strategy with clear goals, content creation and curation, scheduling, and community management, where we monitor and respond to your audience. We report results regularly so you can see what’s working."
+      },
+      {
+       "question": "Which social media platforms do you manage?",
+       "answer": "We manage Facebook, Instagram, TikTok, LinkedIn and YouTube, and newer platforms such as Bluesky. We choose the platforms that fit your audience in Trinidad and Tobago and the wider Caribbean."
+      },
+      {
+       "question": "Do you create the content, or do we supply it?",
+       "answer": "We create it. Our content strategists, designers and copywriters produce posts, graphics and video tailored to each generation you want to reach, from Baby Boomers to Gen Z. You approve the content calendar, and can approve individual posts as needed."
+      },
+      {
+       "question": "How do you measure social media success?",
+       "answer": "We set measurable goals at the start, such as reach, engagement, followers or leads, then track them and report results. We use the data to adjust content and timing so performance keeps improving."
+      },
+      {
+       "question": "Do you manage influencer and creator partnerships?",
+       "answer": "Yes. We find Caribbean creators whose audiences match your customers, agree content and payment, and run the programme as a paid channel. That includes Carnival and diaspora campaigns. We track each creator’s reach, engagement and sales, so you can see which partnerships pay off.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "digital",
+   "title": "Digital Advertising",
+   "meta": {
+    "title": "Digital Advertising Agency Caribbean | Monster Media Group",
+    "description": "Data-driven Google, Meta and programmatic ad campaigns that reach your audience across the Caribbean and measure every dollar.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "DIGITAL ADVERTISING",
+     "subheading": "We specialize in performance marketing—scalable, data-driven ad campaigns that convert."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Google, Facebook, Instagram, X, Pinterest, LinkedIn...",
+     "paragraphs": [
+      "Leverage Internet technologies to deliver your story to consumers. At Monster Media, we deliver results-driven Digital Advertising services. From email campaigns and social media ads to search engine marketing and mobile/web banner ads, we create targeted strategies to boost engagement and conversions. Elevate your online presence and grow your business with our expert solutions."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/dig-ad.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Programmatic Media Buying",
+     "paragraphs": [
+      "Precision, efficiency, automation, and insight-driven results. At Monster Media, we harness the power of programmatic advertising to deliver precision-targeted campaigns that reach the right audience, at the right time, with maximum efficiency and ROI."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/dig-ad.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our digital advertising.",
+     "items": [
+      {
+       "question": "Which digital advertising platforms do you run campaigns on?",
+       "answer": "We run campaigns on Google Search and Display, Facebook, Instagram, X, LinkedIn and Pinterest, plus email marketing and programmatic media buying, to reach your audience across the Caribbean."
+      },
+      {
+       "question": "What is programmatic advertising?",
+       "answer": "Programmatic advertising uses automated, data-driven buying to show your ads to the right people at the right time across many websites and apps. It is more precise and efficient than buying ad space one site at a time."
+      },
+      {
+       "question": "How much should I spend on digital ads?",
+       "answer": "There’s no minimum budget. The right spend depends on your goals, audience and market. We recommend a budget during planning, start with tests, and move spend to the ads and audiences that perform best so every dollar is measured."
+      },
+      {
+       "question": "How do I know my digital ads are working?",
+       "answer": "We track every campaign with conversion tracking and analytics, measuring clicks, leads, sales and cost per result. You get regular reports showing what your spend delivered."
+      },
+      {
+       "question": "What are click-to-WhatsApp ads?",
+       "answer": "They are Facebook and Instagram ads that open a WhatsApp chat with your business instead of a website. Customers can ask questions or order straight away. We set up the ads, your WhatsApp Business catalogue and automated or AI replies, then track how many chats turn into sales.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "apps",
+   "title": "App Development",
+   "meta": {
+    "title": "Mobile App Development Trinidad & Caribbean | Monster Media",
+    "description": "Custom iOS and Android apps for Caribbean businesses, from strategy and UX design to launch and support. Turn your idea into an app people use.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "APP DEVELOPMENT",
+     "subheading": "We’re not just app developers—we’re digital product engineers, building sleek, scalable experiences that live in users’ hands."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "App Development",
+     "paragraphs": [
+      "App development has taken the world by storm: don’t get left behind. Give your users the opportunity to access your business’ services from the convenience of their mobile devices. We provide mobile solutions for the most popular platforms – Android and iOS, and create cutting edge designs. Invest in a mobile application today!"
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/app-dev.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our mobile app development.",
+     "items": [
+      {
+       "question": "Do you build iOS and Android apps?",
+       "answer": "Yes. We design and build custom mobile apps for both iOS and Android for businesses in Trinidad and Tobago and across the Caribbean, from strategy and user experience design to launch."
+      },
+      {
+       "question": "What does it take to turn my app idea into a real app?",
+       "answer": "We start by defining what the app must do and who will use it, then design the screens, build and test the app, and publish it to the App Store and Google Play. After launch, we support and maintain your app."
+      },
+      {
+       "question": "Does my business need an app or just a mobile-friendly website?",
+       "answer": "If customers use your service often, or need features like bookings, loyalty or notifications, an app can help. If they mainly look for information, a fast mobile website is usually enough. We’ll advise which fits."
+      },
+      {
+       "question": "How long does it take to build an app?",
+       "answer": "Most apps take 3 to 4 weeks to build. Apps with accounts, payments or complex integrations can take longer. We confirm your timeline once we have defined the scope.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "public-relations-and-event-management",
+   "title": "Public Relations And Event Management",
+   "meta": {
+    "title": "PR & Event Management Trinidad | Monster Media Group",
+    "description": "Press relations, media launches and memorable events for Caribbean brands. A Trinidad-based team that gets your story told and your event talked about.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "PUBLIC RELATIONS AND EVENT MANAGEMENT",
+     "subheading": "We craft immersive brand experiences and strategic communications that build trust, spark conversation, and leave lasting impressions."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Public Relations",
+     "paragraphs": [
+      "Monster Media excels at Public Relations, building brand awareness, managing your reputation, and securing valuable media coverage. We leverage a full spectrum of PR services, including media relations, crisis communication, reputation management, thought leadership, community relations, and influencer engagement. We craft compelling narratives, cultivate strong media relationships, and execute impactful campaigns that position your brand as a leader in your industry. Our comprehensive approach includes developing targeted PR campaigns, securing media coverage, managing online reputation, and providing detailed reporting and analysis to measure success and refine strategies."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/PR.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Event Management",
+     "paragraphs": [
+      "Monster Media crafts unforgettable event experiences that leave a lasting impression. From concept to execution, we meticulously plan and flawlessly execute every detail, ensuring seamless logistics, captivating audience engagement, and measurable results. We create unique events that align with your brand objectives, drive attendee engagement, and deliver exceptional outcomes."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/Events.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our public relations and event management.",
+     "items": [
+      {
+       "question": "What public relations services do you offer?",
+       "answer": "We offer media relations, press releases and launches, crisis communication, reputation management, thought leadership, community relations and influencer engagement for brands in Trinidad and Tobago and the Caribbean."
+      },
+      {
+       "question": "Can you help during a PR crisis?",
+       "answer": "Yes. We help you respond quickly and clearly: we shape the message, prepare statements, manage media enquiries and monitor coverage and social media to protect your reputation."
+      },
+      {
+       "question": "What kinds of events do you manage?",
+       "answer": "We plan and run brand events such as product launches, media events and promotions, from concept and logistics to on-the-day management and reporting on results."
+      },
+      {
+       "question": "How do you measure PR results?",
+       "answer": "We track media coverage, reach, share of voice and online sentiment, and report on them so you can see how PR is building your brand.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "data-science",
+   "title": "Data Science",
+   "meta": {
+    "title": "Monster Media Group - Data Science",
+    "description": "Explore how Data Science and Predictive Analysis can transform decision-making and drive business value through actionable insight.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "DATA SCIENCE",
+     "subheading": "Working smarter with On-Demand Intelligence and AI-Powered Insights."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Business Intelligence and Statistical Process Control",
+     "paragraphs": [
+      "Gaining insight on current events. In the most general terms Data Science is the extraction of knowledge from data using a combination of computer science, mathematical modeling, statistical analysis and database management. This knowledge can be used in BI and SPC to obtain predictive actionable insight, create data products that have impact now, communicate relevant business narratives, and build confidence in decisions that drive value. BI leverages data to achieve critical business objectives such as:",
+      "• Targeted marketing",
+      "• Online advertising",
+      "• Churn prevention",
+      "• Customer retention",
+      "• Fraud detection",
+      "• Cross selling",
+      "• Optimal product pricing"
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/datascience.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our data science and analytics services.",
+     "items": [
+      {
+       "question": "What data science services does Monster Media Group offer?",
+       "answer": "We offer business intelligence, predictive analytics, statistical process control and AI-powered insights. We turn your sales, customer and marketing data into clear findings and forecasts that guide decisions on targeting, pricing, retention and advertising."
+      },
+      {
+       "question": "How does data science improve my advertising?",
+       "answer": "It shows who your best customers are, which messages and channels reach them, and what is likely to work before you spend. We use these insights to plan, create and optimise every campaign, so your budget goes where it brings the most return."
+      },
+      {
+       "question": "What can predictive analytics do for my business?",
+       "answer": "Predictive analytics uses your past data to forecast what is likely to happen next, such as which customers may leave, which products will sell, or which offers will convert. It helps you act early instead of reacting after the fact."
+      },
+      {
+       "question": "Do I need a lot of data to get started?",
+       "answer": "No. We start with the data you already have, such as sales records, website analytics and social media results. Where possible, we add external data such as market trends and demographic data, so you get a fuller picture from day one.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "brand-strategy-and-positioning",
+   "title": "Brand Strategy And Positioning",
+   "meta": {
+    "title": "Monster Media Group - Brand Strategy and Positioning",
+    "description": "Elevate your business by mastering how to develop your brands position and strategic direction for effective marketing.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "BRAND STRATEGY AND POSITIONING",
+     "subheading": "A successful marketing strategy, whether B2B or B2C, requires a long-term plan that integrates short-term marketing efforts to effectively build brand awareness and achieve sustainable growth."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Values, Experience, Differentiation, Awareness, Perception and Innovation",
+     "paragraphs": [
+      "The ‘why’ behind your brand’s existence. At Monster Media, we specialize in Brand Strategy and Positioning to shape how your brand is perceived by your target audience. Our expert team crafts compelling narratives, defines your unique value, and positions your brand to stand out in a competitive market. Let us help you build a strong, memorable identity that resonates with your audience and drives long-term success. Elevate your brand with strategic insights and a clear, impactful positioning strategy."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/identity.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about brand strategy and positioning.",
+     "items": [
+      {
+       "question": "What is brand strategy and positioning?",
+       "answer": "Brand strategy defines what your brand stands for, who it serves and why customers should choose it over competitors. Positioning is the clear place you want to own in your customers’ minds. Together they guide every message, design and campaign you run."
+      },
+      {
+       "question": "How do you develop a brand strategy?",
+       "answer": "We start with research into your audience, market and competitors. Then we define your positioning, values and messaging, and design a visual identity with brand guidelines so everyone uses it the same way. Finally, we plan the launch and track awareness and perception over time."
+      },
+      {
+       "question": "Do I need a brand strategy if I already have a logo?",
+       "answer": "Yes. A logo is one part of your identity, but strategy decides what you say, to whom and why it matters. Without it, campaigns and social media pull in different directions and cost more to get results."
+      },
+      {
+       "question": "Can you rebrand an established business?",
+       "answer": "Yes. We help established brands in Trinidad and Tobago and the Caribbean refresh their positioning, messaging and visual identity while keeping the trust they have built. We use customer data to decide what to keep and what to change."
+      },
+      {
+       "question": "Do you develop market entry and localisation strategy for international brands?",
+       "answer": "Yes. We build strategy for each Caribbean market a brand wants to reach, and adapt international creative, messaging and media plans to local audiences. Each market gets its own data-backed plan, so the brand stays consistent while the campaign fits local culture and buying habits.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "digital-transformation",
+   "title": "Digital Transformation",
+   "meta": {
+    "title": "Monster Media Group - Digital Transformation",
+    "description": "Discover the benefits of digital transformation, including enhanced agility and data-driven decisions for a competitive edge.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "DIGITAL TRANSFORMATION",
+     "subheading": "We guide businesses through digital evolution—modernizing operations, enhancing customer experiences, and unlocking scalable growth."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "More than just adopting new technology",
+     "paragraphs": [
+      "Digital transformation is the integration of digital technology across all aspects of your business, fundamentally shifting how you operate and deliver value. It’s more than technology; it’s a cultural and operational shift. Our services encompass strategy development, cloud solutions, automation & AI, customer experience enhancement, e-commerce & platform development, cybersecurity & compliance, and change management. We guide you through this journey, ensuring your business is well-positioned for success in the dynamic digital landscape. Benefits include increased efficiency, enhanced customer experiences, improved agility, data-driven decision making, and a competitive advantage."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/seo.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about digital transformation.",
+     "items": [
+      {
+       "question": "What is digital transformation?",
+       "answer": "Digital transformation means using technology and data to change how your business works and serves customers, not just adding new software. It can cover online sales, automated processes, CRM systems and dashboards that help your team decide faster."
+      },
+      {
+       "question": "How can digital transformation help my business?",
+       "answer": "It cuts manual work, connects your systems and gives you real-time data on sales, customers and operations. That makes your business more agile and helps you spot opportunities and problems earlier than competitors."
+      },
+      {
+       "question": "Where do we start?",
+       "answer": "We start with an audit of how your business runs today: your tools, data and customer journey. Then we agree a roadmap of the changes with the biggest payoff, begin with quick wins, and roll out the rest in stages with training for your team. We measure the results and keep improving."
+      },
+      {
+       "question": "Is digital transformation only for large companies?",
+       "answer": "No. Small and mid-sized Caribbean businesses often gain the most, because simple steps such as online ordering, automated follow-ups or a sales dashboard can save hours every week. We scale the plan to your size and budget.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "web-development",
+   "title": "E-Commerce & Web Development",
+   "meta": {
+    "title": "Web Design & E-Commerce Development Trinidad | Monster Media",
+    "description": "Fast, mobile-friendly websites and online stores for Caribbean businesses, built to rank on Google and turn visitors into customers.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "serviceIconNav",
+     "items": [
+      {
+       "label": "Advertising",
+       "link": "/advertising-services/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
+       "iconAlt": "Advertising icon"
+      },
+      {
+       "label": "Web Development",
+       "link": "/web-development/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-web-development.png",
+       "iconAlt": "Web Development icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "App Development",
+       "link": "/apps/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
+       "iconAlt": "App Development icon"
+      },
+      {
+       "label": "Data Science",
+       "link": "/data-science/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
+       "iconAlt": "Data Science icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "PR & Events",
+       "link": "/public-relations-and-event-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-public-relations.png",
+       "iconAlt": "PR & Events icon"
+      },
+      {
+       "label": "Digital Transformation",
+       "link": "/digital-transformation/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-transformation.png",
+       "iconAlt": "Digital Transformation icon"
+      }
+     ]
+    },
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "E-COMMERCE & WEB DEVELOPMENT",
+     "subheading": "Our qualified and experienced full-stack web developers will tell your story."
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Website Interface Development (UX / UI / WCAG / PWA / AMP / GDPR)",
+     "paragraphs": [
+      "At Monster Media, we create stunning, responsive websites that engage your audience, elevate your brand, and seamlessly adapts to all devices, delivering exceptional user experiences. Oh yeah! Designs are optimized for fast loading times and exceeds modern performance standards."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/webdesign.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "E-Commerce, Website Development and Integrated Solutions",
+     "paragraphs": [
+      "Let us at Monster Media help you craft relevant and effective web-based solutions that help your business flourish. Whether it is your first company website, an ecommerce snap-on, integration with SaaS/CMS/CRM/DB/API or just improving your existing website, Monster Media will provide a high quality, stable solution to empower your business across all touchpoints."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/solutions.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Search Engine Optimization (SEO)",
+     "paragraphs": [
+      "Let Monster Media put your website on the search engine map! Monster’s expert SEO services boost rankings, drive organic traffic, and maximize conversions. We combine tailored strategies, advanced optimization, and continuous monitoring to ensure your website dominates search results and delivers a real, measurable impact. Get recognized by search engines and grow your online presence today!"
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/seo.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Website Maintenance, Monitoring and Reporting",
+     "paragraphs": [
+      "Focus on fuling your business growth while we manage your digital presence. Monster Media’s comprehensive maintenance, monitoring, and reporting services ensure that your website runs seamlessly. We proactively manage updates, optimize performance, and keep your content fresh and relevant. Our expert team monitors your site 24/7, swiftly resolving any issues that arise. Receive in-depth monthly reports and expert advice to gain valuable insights into your website’s traffic, performance, and trends. Empower your business to thrive online with worry-free website management."
+     ],
+     "imagePosition": "left",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/monitoring.png"
+    },
+    {
+     "type": "serviceSection",
+     "heading": "Website Firewall and Recovery",
+     "paragraphs": [
+      "Shield your website with advanced firewall and security solutions before threats like ransomware strike! Monster Media’s team specializes in implementing and managing cutting-edge firewalls, intrusion detection systems, and malware scanning to protect your digital assets. With regular vulnerability assessments and proactive monitoring, we identify and neutralize potential threats, including ransomware attacks, before they can cause harm. Don’t leave your website’s safety to chance—secure your business today and ensure peace of mind for tomorrow."
+     ],
+     "imagePosition": "right",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/Firewall-and-Recovery.png"
+    },
+    {
+     "type": "faq",
+     "heading": "FREQUENTLY ASKED QUESTIONS",
+     "intro": "Straight answers about our web design, e-commerce and website support.",
+     "items": [
+      {
+       "question": "Do you build websites and online stores for Caribbean businesses?",
+       "answer": "Yes. We design and build fast, mobile-friendly websites and e-commerce stores for businesses in Trinidad and Tobago and across the Caribbean, from a first company website to integrations with your CRM, payment or inventory systems."
+      },
+      {
+       "question": "Will my new website show up on Google?",
+       "answer": "Every site we build is optimised for search: fast loading, mobile-friendly and structured for Google. We also offer ongoing SEO to grow your rankings and organic traffic after launch."
+      },
+      {
+       "question": "Will my website show up in AI assistants like ChatGPT?",
+       "answer": "We build and update sites so AI assistants can read and quote them: clear answers to buyers’ questions, FAQ and business schema, and access for AI crawlers. We then check whether ChatGPT, Perplexity and Google AI Overviews mention your brand, and keep improving the content until they do."
+      },
+      {
+       "question": "Do you maintain websites after launch?",
+       "answer": "Yes. We offer website maintenance, monitoring and reporting, including updates, security, backups and performance checks, so your site stays fast and secure while you focus on your business."
+      },
+      {
+       "question": "Can you improve my existing website instead of rebuilding it?",
+       "answer": "Yes. We can review your current site and improve its speed, design, SEO and security, or add features such as an online store. If a rebuild makes more sense, we’ll tell you why.",
+       "buttonLabel": "LET'S TALK",
+       "buttonLink": "/#contact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "privacy-policy",
+   "title": "Privacy Policy",
+   "meta": {
+    "title": "Monster Media Group - Privacy Policy",
+    "description": "Review our Privacy Policy to understand our practices regarding data collection, commenting, and image uploads on our site.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "Privacy Policy"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "Thank you for visiting www.monstermediagroup.com. We are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our website."
+      },
+      {
+       "t": "h4",
+       "text": "1. Information We Collect"
+      },
+      {
+       "t": "p",
+       "text": "We may collect the following types of information:"
+      },
+      {
+       "t": "li",
+       "text": "Personal Information: Name, email address, phone number, or other details you provide when contacting us, signing up for newsletters, or making a purchase."
+      },
+      {
+       "t": "li",
+       "text": "Usage Data: Information about how you interact with our website, such as IP address, browser type, pages visited, and time spent on the site."
+      },
+      {
+       "t": "li",
+       "text": "Cookies: We use cookies to enhance your experience and analyze website traffic. You can disable cookies in your browser settings if you prefer."
+      },
+      {
+       "t": "h4",
+       "text": "2. How We Use Your Information"
+      },
+      {
+       "t": "p",
+       "text": "We use your information for the following purposes:"
+      },
+      {
+       "t": "li",
+       "text": "To provide and improve our services."
+      },
+      {
+       "t": "li",
+       "text": "To respond to your inquiries or requests."
+      },
+      {
+       "t": "li",
+       "text": "To send you updates, newsletters, or promotional materials (if you’ve opted in)."
+      },
+      {
+       "t": "li",
+       "text": "To analyze website usage and improve user experience."
+      },
+      {
+       "t": "li",
+       "text": "To comply with legal obligations."
+      },
+      {
+       "t": "h4",
+       "text": "3. How We Protect Your Data"
+      },
+      {
+       "t": "p",
+       "text": "We implement security measures to protect your personal information from unauthorized access, alteration, or disclosure. These measures include encryption, secure servers, and regular security audits."
+      },
+      {
+       "t": "h4",
+       "text": "4. Sharing Your Information"
+      },
+      {
+       "t": "p",
+       "text": "We do not sell, trade, or rent your personal information to third parties. However, we may share your data with:"
+      },
+      {
+       "t": "li",
+       "text": "Service Providers: Trusted third parties who assist us in operating our website or conducting our business."
+      },
+      {
+       "t": "li",
+       "text": "Legal Authorities: If required by law or to protect our rights and safety."
+      },
+      {
+       "t": "li",
+       "text": "Business Transfers: In the event of a merger, acquisition, or sale of assets."
+      },
+      {
+       "t": "h4",
+       "text": "5. Your Rights"
+      },
+      {
+       "t": "p",
+       "text": "You have the right to:"
+      },
+      {
+       "t": "li",
+       "text": "Access, update, or delete your personal information."
+      },
+      {
+       "t": "li",
+       "text": "Opt out of receiving marketing communications."
+      },
+      {
+       "t": "li",
+       "text": "Disable cookies in your browser settings. To exercise these rights, please contact us at contact us."
+      },
+      {
+       "t": "h4",
+       "text": "6. Third-Party Links"
+      },
+      {
+       "t": "p",
+       "text": "Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of these sites. Please review their privacy policies before providing any personal information."
+      },
+      {
+       "t": "h4",
+       "text": "7. Changes to This Policy"
+      },
+      {
+       "t": "p",
+       "text": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We encourage you to review this policy periodically."
+      },
+      {
+       "t": "h4",
+       "text": "8. Contact Us"
+      },
+      {
+       "t": "p",
+       "text": "If you have any questions about this Privacy Policy or how we handle your data, please contact us at:"
+      },
+      {
+       "t": "p",
+       "text": "#18 Francis Road,Maraval, 120101,Trinidad and Tobago1.868.227.6418"
+      },
+      {
+       "t": "p",
+       "text": "Effective Date: 1st January 2025"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "join_our_team",
+   "title": "Join Our Team",
+   "meta": {
+    "title": "Monster Media Group - Join Our Team",
+    "description": "Join our team and be part of an innovative, collaborative, and growth-driven workplace",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "JOIN OUR TEAM"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "We are a small, but vibrant full service agency based in Port of Spain, Trinidad. We value dedicated and passionate people who will work with us to craft pretty unique products for our customers."
+      },
+      {
+       "t": "h3",
+       "text": "SENIOR WEB DEVELOPER"
+      },
+      {
+       "t": "h3",
+       "text": "JUNIOR WEB DEVELOPER"
+      },
+      {
+       "t": "h3",
+       "text": "SOCIAL MEDIA MANAGERS / CONTENT CREATORS"
+      },
+      {
+       "t": "h3",
+       "text": "ADMINISTRATIVE ASSISTANT"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "senior-web-developer",
+   "title": "Senior Web Developer",
+   "meta": {
+    "title": "Monster Media Group - Senior Web developer",
+    "description": "Apply for the Senior Web developer position at Monster Media and drive exciting web projects with your expertise and teamwork.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "SENIOR WEB DEVELOPER"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "Description"
+      },
+      {
+       "t": "p",
+       "text": "As a Lead Web Developer, you will work with a diverse set of specialists including marketers, designers, clients and management to deliver our clients stories through responsive website."
+      },
+      {
+       "t": "p",
+       "text": "Responsibilities:"
+      },
+      {
+       "t": "li",
+       "text": "Act as lead developer."
+      },
+      {
+       "t": "li",
+       "text": "Manage development process."
+      },
+      {
+       "t": "li",
+       "text": "Perform conceptual analysis."
+      },
+      {
+       "t": "li",
+       "text": "Work directly with UX/Creative team."
+      },
+      {
+       "t": "li",
+       "text": "Team player."
+      },
+      {
+       "t": "li",
+       "text": "Adhering to deadlines."
+      },
+      {
+       "t": "li",
+       "text": "Development of project plan and execution of plan."
+      },
+      {
+       "t": "li",
+       "text": "Testing and Debugging"
+      },
+      {
+       "t": "li",
+       "text": "Attend client initiated meetings."
+      },
+      {
+       "t": "li",
+       "text": "Maintenance and support of existing clients."
+      },
+      {
+       "t": "p",
+       "text": "Skills and Qualifications:"
+      },
+      {
+       "t": "li",
+       "text": "3+ years of experience in user interface development."
+      },
+      {
+       "t": "li",
+       "text": "Bachelor’s Degree in Computer Science or related field and/or equivalent experience."
+      },
+      {
+       "t": "li",
+       "text": "Front end – CSS, HTML, bootstrap/foundation."
+      },
+      {
+       "t": "li",
+       "text": "Backend – CMS Frameworks."
+      },
+      {
+       "t": "li",
+       "text": "JQuery and JS."
+      },
+      {
+       "t": "li",
+       "text": "PHP."
+      },
+      {
+       "t": "li",
+       "text": "MySQL."
+      }
+     ]
+    }
+   ],
+   "parent": "join_our_team"
+  },
+  {
+   "slug": "junior-web-developer",
+   "title": "Junior Web Developer",
+   "meta": {
+    "title": "Monster Media Group - Junior Web Developer",
+    "description": "Apply for the Junior Web developer position at Monster Media and drive exciting web projects with your expertise and teamwork.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "JUNIOR WEB DEVELOPER"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "Description"
+      },
+      {
+       "t": "p",
+       "text": "Junior web developer support lead developer."
+      },
+      {
+       "t": "p",
+       "text": "Responsibilities:"
+      },
+      {
+       "t": "li",
+       "text": "Act as junior support to lead developer."
+      },
+      {
+       "t": "li",
+       "text": "CMS configuration."
+      },
+      {
+       "t": "li",
+       "text": "Programming as directed by lead developer."
+      },
+      {
+       "t": "li",
+       "text": "Updating websites."
+      },
+      {
+       "t": "li",
+       "text": "Team player."
+      },
+      {
+       "t": "li",
+       "text": "Adhering to deadlines."
+      },
+      {
+       "t": "li",
+       "text": "Testing."
+      },
+      {
+       "t": "li",
+       "text": "Attend client initiated meetings."
+      },
+      {
+       "t": "li",
+       "text": "Maintenance and support of existing clients."
+      },
+      {
+       "t": "li",
+       "text": "Team Player."
+      },
+      {
+       "t": "p",
+       "text": "Skills and Qualifications:"
+      },
+      {
+       "t": "li",
+       "text": "Passion for development."
+      },
+      {
+       "t": "li",
+       "text": "Programming knowledge."
+      },
+      {
+       "t": "li",
+       "text": "Bachelor’s Degree in Computer Science or a current university student in the field of Computer Science/Information Technology."
+      },
+      {
+       "t": "li",
+       "text": "CMS frameworks."
+      }
+     ]
+    }
+   ],
+   "parent": "join_our_team"
+  },
+  {
+   "slug": "social-media-managers-and-or-content-creators",
+   "title": "Social Media Managers / Content Creators",
+   "meta": {
+    "title": "Social Media Managers and/or Content Creators - Monster Media Group",
+    "description": "Apply for the Social Media Managers and/or Content Creators position at Monster Media and drive exciting web projects with your expertise and teamwork.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "SOCIAL MEDIA MANAGERS / CONTENT CREATORS"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "Description"
+      },
+      {
+       "t": "p",
+       "text": "As our Social Media Manager / Content Creator, you will lead the development and execution of our social media strategy to build brand awareness, foster community engagement, and drive measurable results. You’ll stay on top of the latest trends, leverage emerging platforms, and create content that resonates with our audience while aligning with our brand’s voice and goals."
+      },
+      {
+       "t": "p",
+       "text": "Responsibilities:"
+      },
+      {
+       "t": "li",
+       "text": "Develop and implement a forward-thinking social media strategy across platforms like Instagram, TikTok, LinkedIn, Facebook, Twitter (X), YouTube, and Pinterest."
+      },
+      {
+       "t": "li",
+       "text": "Create, curate, and schedule engaging, platform-specific content, including short-form videos (Reels, TikTok), stories, carousels, and live streams."
+      },
+      {
+       "t": "li",
+       "text": "Build and nurture our online community by actively engaging with followers, responding to comments/DMs, and fostering meaningful conversations."
+      },
+      {
+       "t": "li",
+       "text": "Collaborate with the design and marketing teams to produce high-quality, on-brand visuals, graphics, and videos that align with current trends."
+      },
+      {
+       "t": "li",
+       "text": "Monitor and analyze social media performance using tools like Google Analytics, Hootsuite, Sprout Social, or Dash Hudson, and provide actionable insights to optimize campaigns."
+      },
+      {
+       "t": "li",
+       "text": "Stay ahead of social media trends, algorithm changes, and emerging platforms to keep our strategy fresh and effective."
+      },
+      {
+       "t": "li",
+       "text": "Plan, execute, and optimize paid social media campaigns to drive traffic, conversions, and ROI."
+      },
+      {
+       "t": "li",
+       "text": "Partner with influencers, content creators, and brand advocates to amplify our reach and build authentic connections."
+      },
+      {
+       "t": "li",
+       "text": "Track and report on key metrics (e.g., engagement, reach, follower growth, conversions) to measure campaign success and inform future strategies."
+      },
+      {
+       "t": "li",
+       "text": "Manage the social media content calendar, ensuring consistent posting schedules and timely, relevant content."
+      },
+      {
+       "t": "li",
+       "text": "Experiment with new features (e.g., Instagram Threads, TikTok Trends, LinkedIn Stories) to stay innovative and engaging."
+      },
+      {
+       "t": "p",
+       "text": "Skills and Qualifications:"
+      },
+      {
+       "t": "li",
+       "text": "Proven experience as a Social Media Manager or similar role, with a strong portfolio of successful campaigns."
+      },
+      {
+       "t": "li",
+       "text": "In-depth knowledge of major social media platforms, their algorithms, and best practices."
+      },
+      {
+       "t": "li",
+       "text": "Expertise in creating short-form video content (Reels, TikTok) and familiarity with editing tools like CapCut, Canva, or Adobe Premiere Pro."
+      },
+      {
+       "t": "li",
+       "text": "Strong understanding of paid social media advertising (e.g., Meta Ads, TikTok Ads, LinkedIn Ads)."
+      },
+      {
+       "t": "li",
+       "text": "Excellent written and verbal communication skills, with the ability to adapt tone and style for different platforms."
+      },
+      {
+       "t": "li",
+       "text": "Proficiency in social media management and analytics tools (e.g., Hootsuite, Buffer, Later, Sprout Social)."
+      },
+      {
+       "t": "li",
+       "text": "Creative mindset with a passion for storytelling and visual content."
+      },
+      {
+       "t": "li",
+       "text": "Strong analytical skills and the ability to translate data into actionable insights."
+      },
+      {
+       "t": "li",
+       "text": "Ability to work independently, manage multiple projects, and meet deadlines in a fast-paced environment."
+      }
+     ]
+    }
+   ],
+   "parent": "join_our_team"
+  },
+  {
+   "slug": "administrative-assistant",
+   "title": "Administrative Assistant",
+   "meta": {
+    "title": "Administrative Assistant - Monster Media Group",
+    "description": "Apply for the Administrative Assistant position at Monster Media and drive exciting web projects with your expertise and teamwork.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "ADMINISTRATIVE ASSISTANT"
+    },
+    {
+     "type": "richContent",
+     "content": [
+      {
+       "t": "p",
+       "text": "Description"
+      },
+      {
+       "t": "p",
+       "text": "Provides office services by implementing administrative systems, procedures, and policies, and monitoring administrative projects."
+      },
+      {
+       "t": "p",
+       "text": "Responsibilities:"
+      },
+      {
+       "t": "li",
+       "text": "Serve as office receptionist: answer phones and welcome guests."
+      },
+      {
+       "t": "li",
+       "text": "Manage electronic and physical filing systems. Maintain/purge files according to company policy."
+      },
+      {
+       "t": "li",
+       "text": "Support Finance Department, CEO and Creative Director."
+      },
+      {
+       "t": "li",
+       "text": "Ensures operation of equipment by completing preventive maintenance requirements; calling for repairs; maintaining equipment inventories; evaluating new equipment and techniques."
+      },
+      {
+       "t": "li",
+       "text": "Maintains supplies inventory by checking stock to determine inventory level; anticipating needed supplies; placing and expediting orders for supplies; verifying receipt of supplies."
+      },
+      {
+       "t": "li",
+       "text": "Completes operational requirements by scheduling and assigning administrative projects; expediting work results."
+      },
+      {
+       "t": "li",
+       "text": "Contributes to team effort by accomplishing related results as needed."
+      },
+      {
+       "t": "p",
+       "text": "Skills and Qualifications:"
+      },
+      {
+       "t": "p",
+       "text": "Reporting Skills, Microsoft Word, Excel & Outlook, Quickbooks will be an asset but not necessary, Attention to Detail, Deadline-Oriented, Reporting Research Results, Confidentiality, Time Management, Data Entry Management, General Math Skills."
+      }
+     ]
+    }
+   ],
+   "parent": "join_our_team"
+  },
+  {
+   "slug": "digital-marketing",
+   "title": "If You’re Not Using Programmatic, You’re Losing",
+   "meta": {
+    "title": "Monster Media Group - Digital Marketing",
+    "description": "Unlock the potential of digital marketing for any size business. Improve SEO, user experience, and drive more sales efficiently.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "If You’re Not Using Programmatic, You’re Losing"
+    },
+    {
+     "type": "richContent",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/mediabuying.png",
+     "content": [
+      {
+       "t": "p",
+       "text": "Is your website outdated, difficult to navigate, or not mobile-friendly? These issues can hurt your brand and drive away customers."
+      },
+      {
+       "t": "p",
+       "text": "Our expert team specializes in creating stunning, user-centric websites that:"
+      },
+      {
+       "t": "li",
+       "text": "Improve your brand image: Project a professional and modern image."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience: Make it easy for visitors to find what they need."
+      },
+      {
+       "t": "li",
+       "text": "Boost conversions: Drive more leads and sales."
+      },
+      {
+       "t": "li",
+       "text": "Improve your SEO: Increase your visibility in search results."
+      },
+      {
+       "t": "p",
+       "text": "We offer flexible solutions to fit any budget."
+      },
+      {
+       "t": "h2",
+       "text": "Your competition is using AI, predictive analytics & real-time bidding to get better results."
+      },
+      {
+       "t": "p",
+       "text": "Don’t fall behind—let’s build your winning ad strategy today!"
+      },
+      {
+       "t": "p",
+       "text": "Our proven strategies have helped businesses:"
+      },
+      {
+       "t": "li",
+       "text": "Increase brand awareness and reach."
+      },
+      {
+       "t": "li",
+       "text": "Drive significant sales growth."
+      },
+      {
+       "t": "li",
+       "text": "Build strong relationships with their target audience."
+      },
+      {
+       "t": "li",
+       "text": "Achieve their marketing goals and exceed expectations."
+      },
+      {
+       "t": "p",
+       "text": "Join the ranks of successful businesses that have partnered with us."
+      }
+     ]
+    },
+    {
+     "type": "contactForm"
+    }
+   ]
+  },
+  {
+   "slug": "ecommerce",
+   "title": "Your Competitors Are Winning.",
+   "meta": {
+    "title": "Monster Media Group - Ecommerce",
+    "description": "Enhance your E-commerce store's performance with modern solutions that are fast, secure, and mobile-friendly.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "Your Competitors Are Winning."
+    },
+    {
+     "type": "richContent",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/analysis.png",
+     "content": [
+      {
+       "t": "p",
+       "text": "Is your website outdated, difficult to navigate, or not mobile-friendly? These issues can hurt your brand and drive away customers."
+      },
+      {
+       "t": "p",
+       "text": "Our expert team specializes in creating stunning, user-centric websites that:"
+      },
+      {
+       "t": "li",
+       "text": "Improve your brand image: Project a professional and modern image."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience: Make it easy for visitors to find what they need."
+      },
+      {
+       "t": "li",
+       "text": "Boost conversions: Drive more leads and sales."
+      },
+      {
+       "t": "li",
+       "text": "Improve your SEO: Increase your visibility in search results."
+      },
+      {
+       "t": "p",
+       "text": "We offer flexible solutions to fit any budget."
+      },
+      {
+       "t": "h2",
+       "text": "Is Your Ecommerce Store Losing?"
+      },
+      {
+       "t": "p",
+       "text": "In today’s fast-paced digital world, your ecommerce store needs to be:"
+      },
+      {
+       "t": "li",
+       "text": "Fast, secure, and user-friendly."
+      },
+      {
+       "t": "li",
+       "text": "Optimized for conversions and mobile devices."
+      },
+      {
+       "t": "li",
+       "text": "Able to handle high traffic volumes and peak demand.“"
+      },
+      {
+       "t": "p",
+       "text": "Our team will help you:"
+      },
+      {
+       "t": "li",
+       "text": "Upgrade your existing store or build a new one from scratch."
+      },
+      {
+       "t": "li",
+       "text": "Improve website speed and performance."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience and drive conversions."
+      },
+      {
+       "t": "li",
+       "text": "Integrate with marketing and sales channels."
+      },
+      {
+       "t": "li",
+       "text": "Integrate payment processors"
+      }
+     ]
+    },
+    {
+     "type": "contactForm"
+    }
+   ]
+  },
+  {
+   "slug": "influencer-marketing",
+   "title": "Influencer marketing is more than just celebrity endorsements",
+   "meta": {
+    "title": "Monster Media Group - Influencer Marketing",
+    "description": "Boost your brand with influencer marketing! Partner with top creators to reach your target audience, build trust, and drive engagement.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "Influencer marketing is more than just celebrity endorsements"
+    },
+    {
+     "type": "richContent",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/analysis.png",
+     "content": [
+      {
+       "t": "p",
+       "text": "Is your website outdated, difficult to navigate, or not mobile-friendly? These issues can hurt your brand and drive away customers."
+      },
+      {
+       "t": "p",
+       "text": "Our expert team specializes in creating stunning, user-centric websites that:"
+      },
+      {
+       "t": "li",
+       "text": "Improve your brand image: Project a professional and modern image."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience: Make it easy for visitors to find what they need."
+      },
+      {
+       "t": "li",
+       "text": "Boost conversions: Drive more leads and sales."
+      },
+      {
+       "t": "li",
+       "text": "Improve your SEO: Increase your visibility in search results."
+      },
+      {
+       "t": "p",
+       "text": "We offer flexible solutions to fit any budget."
+      },
+      {
+       "t": "h2",
+       "text": "We understand the budget constraints of small businesses."
+      },
+      {
+       "t": "p",
+       "text": "Our data-driven approach focuses on:"
+      },
+      {
+       "t": "li",
+       "text": "Identifying the right influencers: Aligning with your brand values and target audience."
+      },
+      {
+       "t": "li",
+       "text": "Developing impactful campaigns: Crafting authentic and engaging content."
+      },
+      {
+       "t": "li",
+       "text": "Measuring and optimizing results: Tracking key metrics and adjusting strategies for maximum ROI."
+      },
+      {
+       "t": "li",
+       "text": "Building long-term relationships: Fostering mutually beneficial partnerships with influencers."
+      }
+     ]
+    },
+    {
+     "type": "contactForm"
+    }
+   ]
+  },
+  {
+   "slug": "firewall-and-recovery",
+   "title": "Secure Your Business with Expert Firewall & Recovery Services!",
+   "meta": {
+    "title": "Monster Media Group - Firewall and Recovery",
+    "description": "Is your website secure? Explore ways for securing access to sensitive systems or data to prevent breaches and downtime.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "Secure Your Business with Expert Firewall & Recovery Services!"
+    },
+    {
+     "type": "richContent",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/Firewall-and-Recovery.png",
+     "content": [
+      {
+       "t": "p",
+       "text": "Is your website outdated, difficult to navigate, or not mobile-friendly? These issues can hurt your brand and drive away customers."
+      },
+      {
+       "t": "p",
+       "text": "Our expert team specializes in creating stunning, user-centric websites that:"
+      },
+      {
+       "t": "li",
+       "text": "Improve your brand image: Project a professional and modern image."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience: Make it easy for visitors to find what they need."
+      },
+      {
+       "t": "li",
+       "text": "Boost conversions: Drive more leads and sales."
+      },
+      {
+       "t": "li",
+       "text": "Improve your SEO: Increase your visibility in search results."
+      },
+      {
+       "t": "p",
+       "text": "We offer flexible solutions to fit any budget."
+      },
+      {
+       "t": "h2",
+       "text": "Cyber threats are on the rise, and the consequences can be devastating."
+      },
+      {
+       "t": "p",
+       "text": "Here’s what you’re risking:"
+      },
+      {
+       "t": "li",
+       "text": "Data Breaches: Sensitive information exposed to hackers."
+      },
+      {
+       "t": "li",
+       "text": "Downtime: Operations halted, costing time and money."
+      },
+      {
+       "t": "li",
+       "text": "Reputation Damage: Loss of customer trust and brand credibility."
+      }
+     ]
+    },
+    {
+     "type": "contactForm"
+    }
+   ]
+  },
+  {
+   "slug": "feedback",
+   "title": "We Love Feedback.",
+   "meta": {
+    "title": "Monster Media Group - Feedback",
+    "description": "We want to hear from you and how we can improve to serve you better.",
+    "noindex": false
+   },
+   "layout": [
+    {
+     "type": "pageIntro",
+     "style": "large",
+     "heading": "We Love Feedback."
+    },
+    {
+     "type": "richContent",
+     "image": "https://monstermediagroup.com/wp-content/uploads/2021/02/datascience.png",
+     "content": [
+      {
+       "t": "p",
+       "text": "Is your website outdated, difficult to navigate, or not mobile-friendly? These issues can hurt your brand and drive away customers."
+      },
+      {
+       "t": "p",
+       "text": "Our expert team specializes in creating stunning, user-centric websites that:"
+      },
+      {
+       "t": "li",
+       "text": "Improve your brand image: Project a professional and modern image."
+      },
+      {
+       "t": "li",
+       "text": "Enhance user experience: Make it easy for visitors to find what they need."
+      },
+      {
+       "t": "li",
+       "text": "Boost conversions: Drive more leads and sales."
+      },
+      {
+       "t": "li",
+       "text": "Improve your SEO: Increase your visibility in search results."
+      },
+      {
+       "t": "p",
+       "text": "We offer flexible solutions to fit any budget."
+      },
+      {
+       "t": "h2",
+       "text": "Tell us what you like and dislike about us. Be honest—we won't be offended."
+      }
+     ]
+    },
+    {
+     "type": "contactForm"
+    }
+   ]
+  }
+ ],
+ "portfolio": [
+  {
+   "title": "Agriman",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2026/07/thumbnail.png",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2026/07/agrimanfull-e1784138890675.png"
+   ],
+   "sortOrder": 0
+  },
+  {
+   "title": "Pearl and Dean",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2026/05/thumbnail-1.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2026/05/pandd.png"
+   ],
+   "sortOrder": 1
+  },
+  {
+   "title": "Denny’s",
+   "categories": [
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2025/05/thumbnail-2.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2025/05/Denny.jpg"
+   ],
+   "sortOrder": 2
+  },
+  {
+   "title": "Holiday Inn Express",
+   "categories": [
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2025/05/thumbnail-1.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2025/05/HIEX.jpg"
+   ],
+   "sortOrder": 3
+  },
+  {
+   "title": "Pizza Hut",
+   "categories": [
+    "Advertising"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-25.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/PizzaHut_press.jpg"
+   ],
+   "sortOrder": 4
+  },
+  {
+   "title": "Sahara",
+   "categories": [
+    "Advertising"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-24.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/Sahara3.jpg"
+   ],
+   "sortOrder": 5
+  },
+  {
+   "title": "Colfire",
+   "categories": [
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-23.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/02/colfire.jpg"
+   ],
+   "sortOrder": 6
+  },
+  {
+   "title": "Zoom Caribbean",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail1-4.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2024/04/zoom-site.png"
+   ],
+   "sortOrder": 7
+  },
+  {
+   "title": "Betahomes",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail1-3.jpg",
+   "images": [
+    ""
+   ],
+   "sortOrder": 8
+  },
+  {
+   "title": "Ministry of Tourism",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail1-2.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2024/04/mtca-big1.png"
+   ],
+   "sortOrder": 9
+  },
+  {
+   "title": "Tourism Trinidad",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail1-1.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2024/04/tourismtt-big1.png"
+   ],
+   "sortOrder": 10
+  },
+  {
+   "title": "Ministry of National Security",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail1.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2024/04/mns-big1.jpg"
+   ],
+   "sortOrder": 11
+  },
+  {
+   "title": "Home Solutions",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-22.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/HSTT.jpg"
+   ],
+   "sortOrder": 12
+  },
+  {
+   "title": "MIC Institute of Technology",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-21.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/mic-web.jpg"
+   ],
+   "sortOrder": 13
+  },
+  {
+   "title": "Beacon",
+   "categories": [
+    "Advertising"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-20.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/BEA-Press.jpg"
+   ],
+   "sortOrder": 14
+  },
+  {
+   "title": "First Citizens Investment Services",
+   "categories": [
+    "Publication Design"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-19.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/FCIS1.jpg"
+   ],
+   "sortOrder": 15
+  },
+  {
+   "title": "Clarke’s Court",
+   "categories": [
+    "Advertising"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-18.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/CCPoster.jpg"
+   ],
+   "sortOrder": 16
+  },
+  {
+   "title": "Peake Trading",
+   "categories": [
+    "Advertising",
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-17.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/PeakeFlyers.jpg"
+   ],
+   "sortOrder": 17
+  },
+  {
+   "title": "The Original Diary Bar",
+   "categories": [
+    "Advertising",
+    "Corporate Identity",
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-16.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/MMG-Logos4.jpg"
+   ],
+   "sortOrder": 18
+  },
+  {
+   "title": "Movietowne",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-15.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/02/solutions.png"
+   ],
+   "sortOrder": 19
+  },
+  {
+   "title": "Grenada Corporate Bank",
+   "categories": [
+    "Advertising"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-14.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/GCB1.jpg"
+   ],
+   "sortOrder": 20
+  },
+  {
+   "title": "Logos",
+   "categories": [
+    "Corporate Identity"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2021/01/logos_thumbnail.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/MMG-Logos51.jpg"
+   ],
+   "sortOrder": 21
+  },
+  {
+   "title": "Housing Development Corporation",
+   "categories": [
+    "Advertising",
+    "Publication Design",
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-12.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/HDCDivali.jpg"
+   ],
+   "sortOrder": 22
+  },
+  {
+   "title": "Angostura Global Cocktail Challenge",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-11.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/Angostura-GCC.jpg"
+   ],
+   "sortOrder": 23
+  },
+  {
+   "title": "Cinema One",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-10.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/CinemaOne.jpg"
+   ],
+   "sortOrder": 24
+  },
+  {
+   "title": "Peake One Stop",
+   "categories": [
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-9.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/peake-OS.jpg"
+   ],
+   "sortOrder": 25
+  },
+  {
+   "title": "EASTERN CARIBBEAN HOME MORTGAGE BANK",
+   "categories": [
+    "Publication Design"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-8.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/echmb.jpg"
+   ],
+   "sortOrder": 26
+  },
+  {
+   "title": "Cold Stone Creamery",
+   "categories": [
+    "Advertising",
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-7.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/CSC-AD.jpg"
+   ],
+   "sortOrder": 27
+  },
+  {
+   "title": "Yuma",
+   "categories": [
+    "Advertising",
+    "Corporate Identity",
+    "Publication Design",
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-6.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/INDULGE-1.jpg"
+   ],
+   "sortOrder": 28
+  },
+  {
+   "title": "Republic Bank Limited",
+   "categories": [
+    "Advertising",
+    "Publication Design"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-5.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/PMAD-Magazine.jpg"
+   ],
+   "sortOrder": 29
+  },
+  {
+   "title": "AGOSTINI BUILDING SOLUTIONS",
+   "categories": [
+    "Advertising",
+    "Corporate Identity"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-4.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/MMG-Logos51.jpg"
+   ],
+   "sortOrder": 30
+  },
+  {
+   "title": "National Lotteries Control Board",
+   "categories": [
+    "Advertising",
+    "Corporate Identity",
+    "Publication Design"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-3.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/NLCB-Magazine.jpg"
+   ],
+   "sortOrder": 31
+  },
+  {
+   "title": "Flavorite Foods Limited",
+   "categories": [
+    "Advertising",
+    "Publication Design",
+    "Social Media",
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-2.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/FFL-peanut.jpg"
+   ],
+   "sortOrder": 32
+  },
+  {
+   "title": "The House of Angostura",
+   "categories": [
+    "Web Development"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2021/01/Angostura.jpg"
+   ],
+   "sortOrder": 33
+  },
+  {
+   "title": "Peake Technologies",
+   "categories": [
+    "Advertising",
+    "Social Media"
+   ],
+   "thumbnail": "https://monstermediagroup.com/wp-content/uploads/2024/04/thumbnail-1.jpg",
+   "images": [
+    "https://monstermediagroup.com/wp-content/uploads/2020/12/peake-tech.jpg"
+   ],
+   "sortOrder": 34
+  }
+ ],
+ "organisationSchema": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": [
+     "ProfessionalService",
+     "LocalBusiness"
+    ],
+    "@id": "https://monstermediagroup.com/#localbusiness",
+    "name": "Monster Media Group",
+    "url": "https://monstermediagroup.com/",
+    "telephone": "+1-868-227-6418",
+    "description": "Data-driven advertising and digital marketing agency serving brands across the Caribbean. An in-house data science team informs every stage of our advertising and creative work, from audience insight to measured results. Services: data science, advertising, web design and development, social media management, digital advertising, apps, branding and PR.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "18 Francis Road",
+     "addressLocality": "Maraval",
+     "addressRegion": "Port of Spain",
+     "postalCode": "120101",
+     "addressCountry": "TT"
+    },
+    "areaServed": [
+     {
+      "@type": "Country",
+      "name": "Trinidad and Tobago"
+     },
+     {
+      "@type": "Place",
+      "name": "Caribbean"
+     }
+    ],
+    "parentOrganization": {
+     "@id": "https://monstermediagroup.com/#organization"
+    },
+    "sameAs": [
+     "https://www.facebook.com/monstermediagroupltd/",
+     "https://www.linkedin.com/company/monster-media-group-limited/"
+    ],
+    "knowsAbout": [
+     "Data science",
+     "Predictive analytics",
+     "Business intelligence",
+     "Data-driven advertising",
+     "Advertising",
+     "Digital marketing",
+     "Web design",
+     "Social media management",
+     "Mobile app development",
+     "Brand strategy",
+     "Public relations"
+    ],
+    "email": "sales@monstermediagroup.com",
+    "logo": "https://monstermediagroup.com/wp-content/uploads/2025/02/mmg-logo-webp.webp",
+    "image": "https://monstermediagroup.com/wp-content/uploads/2025/02/mmg-logo-webp.webp",
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Advertising and digital marketing services",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Data science and predictive analytics",
+        "url": "https://monstermediagroup.com/data-science/",
+        "description": "Business intelligence, predictive analytics, statistical process control and AI-powered insights that guide targeting, pricing, retention and advertising decisions, and inform all of our creative work.",
+        "serviceType": "Data science",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Advertising",
+        "url": "https://monstermediagroup.com/advertising-services/",
+        "description": "Print, radio, TV, outdoor and 360° campaigns, visual identity and corporate communications.",
+        "serviceType": "Advertising",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Web design and e-commerce development",
+        "url": "https://monstermediagroup.com/web-development/",
+        "description": "Fast, mobile-friendly websites and online stores, SEO, integrations and website maintenance.",
+        "serviceType": "Web design and e-commerce development",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Social media management",
+        "url": "https://monstermediagroup.com/social-media-management/",
+        "description": "Social media strategy, content creation and community management on Facebook, Instagram, TikTok, LinkedIn and YouTube.",
+        "serviceType": "Social media management",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Digital advertising",
+        "url": "https://monstermediagroup.com/digital/",
+        "description": "Google, Meta, LinkedIn and programmatic ad campaigns, email marketing and search engine marketing.",
+        "serviceType": "Digital advertising",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Mobile app development",
+        "url": "https://monstermediagroup.com/apps/",
+        "description": "Custom iOS and Android apps, from design to launch.",
+        "serviceType": "Mobile app development",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Public relations and event management",
+        "url": "https://monstermediagroup.com/public-relations-and-event-management/",
+        "description": "Media relations, crisis communication, reputation management and brand events.",
+        "serviceType": "Public relations and event management",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Brand strategy and positioning",
+        "url": "https://monstermediagroup.com/brand-strategy-and-positioning/",
+        "description": "Brand strategy, value proposition and market positioning.",
+        "serviceType": "Brand strategy and positioning",
+        "provider": {
+         "@id": "https://monstermediagroup.com/#localbusiness"
+        },
+        "areaServed": {
+         "@type": "Place",
+         "name": "Caribbean"
+        }
+       }
+      }
+     ]
+    },
+    "slogan": "Where data and creativity meet"
+   },
+   {
+    "@type": "WebSite",
+    "@id": "https://monstermediagroup.com/#website",
+    "url": "https://monstermediagroup.com/",
+    "name": "Monster Media Group",
+    "inLanguage": "en-GB"
+   }
+  ]
+ }
+}

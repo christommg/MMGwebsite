@@ -8,10 +8,16 @@ importers:
 
   .:
     dependencies:
+      '@next/third-parties':
+        specifier: ^16.5.2
+        version: 16.5.2(next@16.4.6(@babel/core@7.29.20)(@playwright/test@1.63.0)(@types/node@22.19.9)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(sass@1.77.4))(react@19.2.9)
       '@payloadcms/admin-bar':
         specifier: 3.97.0
         version: 3.97.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
       '@payloadcms/db-postgres':
+        specifier: 3.97.0
+        version: 3.97.0(payload@3.97.0(graphql@16.15.0)(typescript@5.7.3))
+      '@payloadcms/email-nodemailer':
         specifier: 3.97.0
         version: 3.97.0(payload@3.97.0(graphql@16.15.0)(typescript@5.7.3))
       '@payloadcms/live-preview-react':
@@ -120,6 +126,9 @@ importers:
       '@types/escape-html':
         specifier: ^1.0.2
         version: 1.0.4
+      '@types/jsdom':
+        specifier: ^30.0.0
+        version: 30.0.0
       '@types/node':
         specifier: 22.19.9
         version: 22.19.9
@@ -1542,6 +1551,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@next/third-parties@16.5.2':
+    resolution: {integrity: sha512-XKG9HkO2Muo2b6y9yxn2PMSfhHSUaR3wowQ0FsomrUJ6Snt5RFbMD/QAZolGxV5oj7MCpIOG+g6AdpY6gW8xgw==}
+    peerDependencies:
+      next: ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
+      react: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
+
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
     engines: {node: '>= 8'}
@@ -1571,6 +1586,12 @@ packages:
 
   '@payloadcms/drizzle@3.97.0':
     resolution: {integrity: sha512-SRZ3YFBsH7hUUB/uTRSUiNBhbdA+KGQigctvRBtt1Bqbk9lt8vB83JRc54mAW8A+G0gyylnVE4bnAcsZIBcrQQ==}
+    peerDependencies:
+      payload: 3.97.0
+
+  '@payloadcms/email-nodemailer@3.97.0':
+    resolution: {integrity: sha512-2PbYgHXYu3NftyudYVZl04UO78EaqOIfY9NGHxspB8ennbazQahZAKdE2tljGzqAEz6l+LacGWGKxGjDLf6vjA==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
     peerDependencies:
       payload: 3.97.0
 
@@ -2249,6 +2270,9 @@ packages:
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
 
+  '@types/jsdom@30.0.0':
+    resolution: {integrity: sha512-uAHGxujGE0cDaKGdK28zgDotFtNA7MKq5DXl8LrfdxdCI8VHcg15oJz+amHTChPNI5JpgEPQWc2xFdrw3em/nQ==}
+
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
@@ -2288,6 +2312,9 @@ packages:
 
   '@types/react@19.2.14':
     resolution: {integrity: sha512-ilcTH/UniCkMdtexkoCN0bI7pMcJDvmQFPvuPvmEaYA/NSfFTAgdUSLAoVjaRJm7+6PvcM+q1zYOwS4wTYMF9w==}
+
+  '@types/tough-cookie@4.0.5':
+    resolution: {integrity: sha512-/Ad8+nIOV7Rl++6f1BdKxFSMgmoqEoYbHRpPcx3JEfv8VRsQe9Z4mCXeJBzxs7mbHY/XOZZuXlRNfhpVPbs6ZA==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -4045,6 +4072,10 @@ packages:
     resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
 
+  nodemailer@10.6.7:
+    resolution: {integrity: sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==}
+    engines: {node: '>=20.0.0'}
+
   normalize-path@3.0.0:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
     engines: {node: '>=0.10.0'}
@@ -4685,6 +4716,9 @@ packages:
     resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
+  third-party-capital@1.0.20:
+    resolution: {integrity: sha512-oB7yIimd8SuGptespDAZnNkzIz+NWaJCu2RMsbs4Wmp9zSDUM8Nhi3s2OOcqYuv3mN4hitXc8DVx+LyUmbUDiA==}
+
   thread-stream@3.2.0:
     resolution: {integrity: sha512-zLBvqpwr4Esa0kRjcrzGU6zL25lePWaCLMx0RQFrmteozIfeNdaMLpG5U7PeHzvlFkAWaRKA9/KVW4F60iB+qw==}
 
@@ -4819,6 +4853,9 @@ packages:
 
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+
+  undici-types@8.14.1:
+    resolution: {integrity: sha512-yzyRonQ9qjBl2nyeY0t5/7K6j54Liqfi7zPRCn+GH1a+sIAUG+PMatjpIeKyZKgphmKmvtl5nX7xa3J6RJMqgQ==}
 
   undici@7.30.1:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
@@ -6235,6 +6272,12 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.4.6':
     optional: true
 
+  '@next/third-parties@16.5.2(next@16.4.6(@babel/core@7.29.20)(@playwright/test@1.63.0)(@types/node@22.19.9)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(sass@1.77.4))(react@19.2.9)':
+    dependencies:
+      next: 16.4.6(@babel/core@7.29.20)(@playwright/test@1.63.0)(@types/node@22.19.9)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(sass@1.77.4)
+      react: 19.2.9
+      third-party-capital: 1.0.20
+
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
       '@nodelib/fs.stat': 2.0.5
@@ -6336,6 +6379,11 @@ snapshots:
       - prisma
       - sql.js
       - sqlite3
+
+  '@payloadcms/email-nodemailer@3.97.0(payload@3.97.0(graphql@16.15.0)(typescript@5.7.3))':
+    dependencies:
+      nodemailer: 10.6.7
+      payload: 3.97.0(graphql@16.15.0)(typescript@5.7.3)
 
   '@payloadcms/graphql@3.97.0(graphql@16.15.0)(payload@3.97.0(graphql@16.15.0)(typescript@5.7.3))(typescript@5.7.3)':
     dependencies:
@@ -7023,6 +7071,13 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
+  '@types/jsdom@30.0.0':
+    dependencies:
+      '@types/node': 22.19.9
+      '@types/tough-cookie': 4.0.5
+      parse5: 8.1.1
+      undici-types: 8.14.1
+
   '@types/json-schema@7.0.15': {}
 
   '@types/json5@0.0.29': {}
@@ -7060,6 +7115,8 @@ snapshots:
   '@types/react@19.2.14':
     dependencies:
       csstype: 3.2.4
+
+  '@types/tough-cookie@4.0.5': {}
 
   '@types/trusted-types@2.0.7': {}
 
@@ -9093,6 +9150,8 @@ snapshots:
 
   node-releases@2.0.69: {}
 
+  nodemailer@10.6.7: {}
+
   normalize-path@3.0.0: {}
 
   object-assign@4.1.1: {}
@@ -9884,6 +9943,8 @@ snapshots:
 
   tapable@2.3.6: {}
 
+  third-party-capital@1.0.20: {}
+
   thread-stream@3.2.0:
     dependencies:
       real-require: 0.2.0
@@ -10027,6 +10088,8 @@ snapshots:
       which-boxed-primitive: 1.1.1
 
   undici-types@6.21.0: {}
+
+  undici-types@8.14.1: {}
 
   undici@7.30.1: {}
 

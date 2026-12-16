@@ -23,7 +23,10 @@ const nextConfig: NextConfig = {
         pathname: '/api/media/file/**',
       },
     ],
-    qualities: [100],
+    qualities: [80],
+    deviceSizes: [640, 828, 1080, 1440, 1920],
+    imageSizes: [64, 128, 256, 384],
+    formats: ['image/avif', 'image/webp'],
     remotePatterns: [
       ...[NEXT_PUBLIC_SERVER_URL /* 'https://example.com' */].map((item) => {
         const url = new URL(item)
@@ -45,6 +48,10 @@ const nextConfig: NextConfig = {
     return webpackConfig
   },
   reactStrictMode: true,
+  // Trailing slashes (WordPress-style URLs) are added by src/middleware.ts for pages only,
+  // so API, media and image-optimiser URLs are left alone.
+  skipTrailingSlashRedirect: true,
+  poweredByHeader: false,
   redirects,
   turbopack: {
     root: path.resolve(dirname),

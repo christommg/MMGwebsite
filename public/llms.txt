@@ -1,0 +1,30 @@
+# Monster Media Group
+
+> Monster Media Group (MMG) is a data-driven advertising and digital marketing agency based at 18 Francis Road, Maraval, Trinidad and Tobago, serving brands across the Caribbean. MMG has an in-house data science capability and uses data at every stage of its advertising and creative work: audience and market analysis before a campaign, performance tracking during it, and measured results afterwards. Services: strategy, data-driven analytics and data science, advertising (print, radio, TV, outdoor), web design and e-commerce, social media management, digital and programmatic advertising, mobile apps, and PR and events. Clients include leading Caribbean brands and government bodies.
+
+Contact: sales@monstermediagroup.com, +1-868-227-6418
+
+## How MMG works
+
+- Data first: every campaign starts with analysis of the audience, market and past results to predict what will work.
+- Creative built on insight: designers, copywriters and strategists use those findings to shape the message, channels and budget.
+- Measured and improved: campaigns are tracked with analytics and conversion data, and the results feed the next campaign.
+
+## Services
+
+- [Strategy: brand strategy and positioning](https://monstermediagroup.com/brand-strategy-and-positioning/): Marketing and brand strategy, value proposition and market positioning, grounded in audience and market data.
+- [Data science and data-driven analytics](https://monstermediagroup.com/data-science/): Data-driven analytics, business intelligence, predictive analytics, statistical process control and AI-powered insights that guide targeting, pricing, retention and advertising decisions.
+- [Advertising](https://monstermediagroup.com/advertising-services/): Print, radio, TV, outdoor and 360° campaigns, visual identity and corporate communications.
+- [Web design and e-commerce development](https://monstermediagroup.com/web-development/): Fast, mobile-friendly websites and online stores, SEO, integrations and website maintenance.
+- [Social media management](https://monstermediagroup.com/social-media-management/): Strategy, content creation and community management on Facebook, Instagram, TikTok, LinkedIn and YouTube.
+- [Digital advertising](https://monstermediagroup.com/digital/): Google, Meta, LinkedIn and programmatic ad campaigns, email marketing and search engine marketing.
+- [Mobile app development](https://monstermediagroup.com/apps/): Custom iOS and Android apps, from design to launch.
+- [Public relations and event management](https://monstermediagroup.com/public-relations-and-event-management/): Media relations, crisis communication, reputation management and brand events.
+- [Digital marketing](https://monstermediagroup.com/digital-marketing/): SEO, user experience and conversion-focused digital marketing.
+- [Influencer marketing](https://monstermediagroup.com/influencer-marketing/): Campaigns with creators who reach your target audience.
+
+## About
+
+- [Home](https://monstermediagroup.com/): Overview of the agency, services and clients.
+- [Blog](https://blog.monstermediagroup.com/): Articles on advertising, marketing and technology in the Caribbean.
+- [Careers](https://monstermediagroup.com/join_our_team/): Open positions at Monster Media Group.

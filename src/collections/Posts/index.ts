@@ -149,6 +149,11 @@ export const Posts: CollectionConfig<'posts'> = {
             }),
 
             MetaDescriptionField({}),
+            {
+              name: 'noindex',
+              type: 'checkbox',
+              label: 'Hide this page from search engines (noindex)',
+            },
             PreviewField({
               // if the `generateUrl` function is configured
               hasGenerateFn: true,

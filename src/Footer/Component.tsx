@@ -2,31 +2,65 @@ import { getCachedGlobal } from '@/utilities/getGlobals'
 import Link from 'next/link'
 import React from 'react'
 
-import { ThemeSelector } from '@/providers/Theme/ThemeSelector'
 import { CMSLink } from '@/components/Link'
-import { Logo } from '@/components/Logo/Logo'
 
 export async function Footer() {
-  const footerData = await getCachedGlobal('footer', 1)()
-
+  const [footerData, settings] = await Promise.all([
+    getCachedGlobal('footer', 1)(),
+    getCachedGlobal('siteSettings', 0)(),
+  ])
   const navItems = footerData?.navItems || []
+  const phone = settings?.phone || ''
 
   return (
-    <footer className="mt-auto border-t border-border bg-black dark:bg-card text-white">
-      <div className="container py-8 gap-8 flex flex-col md:flex-row md:justify-between">
-        <Link className="flex items-center" href="/">
-          <Logo />
-        </Link>
-
-        <div className="flex flex-col-reverse items-start md:flex-row gap-4 md:items-center">
-          <ThemeSelector />
-          <nav className="flex flex-col md:flex-row gap-4">
-            {navItems.map(({ link }, i) => {
-              return <CMSLink className="text-white" key={i} {...link} />
-            })}
-          </nav>
+    <footer className="mt-auto border-t border-black/10 bg-white">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 text-sm md:grid-cols-3 md:items-center">
+        <div className="space-y-2">
+          <Link href="/" aria-label="Monster Media Group home">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/mmg-logo-black.png" alt="Monster Media Group" width={170} height={29} />
+          </Link>
+          {settings?.address ? <p className="whitespace-pre-line">{settings.address}</p> : null}
+          {phone ? (
+            <p>
+              <a href={`tel:${phone.replace(/[^+\d]/g, '')}`} className="hover:text-black">
+                {phone.replace(/^\+1-/, '1.').replace(/-/g, '.')}
+              </a>
+            </p>
+          ) : null}
         </div>
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 md:justify-center">
+          {(settings?.socials || []).map((s) => (
+            <a
+              key={s.url}
+              href={s.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-heading uppercase tracking-wide hover:text-black"
+            >
+              {s.label}
+            </a>
+          ))}
+        </div>
+        <nav aria-label="Footer" className="flex flex-col gap-2 md:items-end">
+          {navItems.map(({ link }, i) => (
+            <CMSLink key={i} {...link} appearance="inline" className="hover:text-black" />
+          ))}
+          {settings?.wazeUrl ? (
+            <a href={settings.wazeUrl} target="_blank" rel="noopener noreferrer" className="hover:text-black">
+              Find us on Waze
+            </a>
+          ) : null}
+          {settings?.googleMapsUrl ? (
+            <a href={settings.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-black">
+              Find us on Google Maps
+            </a>
+          ) : null}
+        </nav>
       </div>
+      <p className="border-t border-black/10 py-4 text-center text-xs">
+        © {new Date().getFullYear()} {settings?.businessName || 'Monster Media Group'}. All rights reserved.
+      </p>
     </footer>
   )
 }
