@@ -21,19 +21,19 @@ replacing WordPress/Elementor/Slider Revolution. Editors manage everything at `/
 
 ```bash
 cp .env.example .env   # fill in DATABASE_URL and PAYLOAD_SECRET at least
-pnpm install
-pnpm dev               # http://localhost:3000, admin at /admin
-pnpm seed:mmg          # import the content captured from the WordPress site (empty DB only)
+npm install
+npm run dev               # http://localhost:3000, admin at /admin
+npm run seed:mmg          # import the content captured from the WordPress site (empty DB only)
 ```
 
 ## Deploying on Hostinger (Node.js web app)
 
 1. hPanel → Websites → Add website → **Node.js app** → connect this GitHub repo, branch `main`.
-2. Node 22, install `pnpm install`, build `pnpm build`, start `pnpm start`.
+2. Node 22, package manager **npm**, install `npm install`, build `npm run build`, start `npm run start`.
 3. Add the environment variables from `.env.example`.
 4. Deploy. The database schema is created automatically from `src/migrations` on first start.
 5. Open `/admin`, create the first admin user, then open `/next/import/?start=1` to import the
    content (it runs in the background; reload `/next/import/` to watch progress).
 
-After changing collections or blocks, run `pnpm payload migrate:create <name>` and commit the
+After changing collections or blocks, run `npx payload migrate:create <name>` and commit the
 migration.
