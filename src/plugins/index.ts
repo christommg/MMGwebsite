@@ -4,6 +4,7 @@ import { redirectsPlugin } from '@payloadcms/plugin-redirects'
 import { seoPlugin } from '@payloadcms/plugin-seo'
 import { searchPlugin } from '@payloadcms/plugin-search'
 import { Plugin } from 'payload'
+import { s3Storage } from '@payloadcms/storage-s3'
 import { revalidateRedirects } from '@/hooks/revalidateRedirects'
 import { GenerateTitle, GenerateURL } from '@payloadcms/plugin-seo/types'
 import { FixedToolbarFeature, HeadingFeature, lexicalEditor } from '@payloadcms/richtext-lexical'
@@ -23,7 +24,28 @@ const generateURL: GenerateURL<Post | Page> = ({ doc }) => {
   return doc?.slug && doc.slug !== 'home' ? `${url}/${doc.slug}/` : `${url}/`
 }
 
+// Media goes to the Garage S3 bucket when S3_BUCKET is set; otherwise to local disk.
+// Files are still served through /api/media/file/..., so the bucket can stay private.
+const storage: Plugin[] = process.env.S3_BUCKET
+  ? [
+      s3Storage({
+        collections: { media: true },
+        bucket: process.env.S3_BUCKET,
+        config: {
+          endpoint: process.env.S3_ENDPOINT,
+          region: process.env.S3_REGION || 'garage',
+          forcePathStyle: process.env.S3_FORCE_PATH_STYLE !== 'false',
+          credentials: {
+            accessKeyId: process.env.S3_ACCESS_KEY_ID || '',
+            secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || '',
+          },
+        },
+      }),
+    ]
+  : []
+
 export const plugins: Plugin[] = [
+  ...storage,
   redirectsPlugin({
     collections: ['pages', 'posts'],
     overrides: {

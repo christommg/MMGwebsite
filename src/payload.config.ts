@@ -66,6 +66,8 @@ export default buildConfig({
     // In production the schema is created/updated from src/migrations on start-up.
     // After changing collections, run `pnpm payload migrate:create <name>` and commit it.
     prodMigrations: migrations,
+    // Always use migrations (no automatic schema push in dev), so dev and live stay in step.
+    push: false,
   }),
   collections: [Pages, Posts, Portfolio, Media, Categories, Enquiries, Users],
   cors: [getServerSideURL()].filter(Boolean),
