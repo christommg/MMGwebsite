@@ -52,6 +52,11 @@ const nextConfig: NextConfig = {
   // so API, media and image-optimiser URLs are left alone.
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
+  // Shared hosting has few CPU processes: build with a single worker, and skip the
+  // type check during the deploy build (run `npx tsc --noEmit` locally instead).
+  experimental: { cpus: 1, workerThreads: false, webpackMemoryOptimizations: true },
+  typescript: { ignoreBuildErrors: true },
+  productionBrowserSourceMaps: false,
   redirects,
   turbopack: {
     root: path.resolve(dirname),
