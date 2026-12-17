@@ -3,7 +3,7 @@ import { revalidatePath, revalidateTag } from 'next/cache'
 import { headers } from 'next/headers'
 import { getPayload } from 'payload'
 
-import { importSteps } from '@/endpoints/mmg-import'
+import { importSteps, resetBatch } from '@/endpoints/mmg-import'
 
 /**
  * Content import for hosting without a shell. Log in to /admin, then open /next/import/.
@@ -12,6 +12,7 @@ import { importSteps } from '@/endpoints/mmg-import'
  * is safe to reload and run again.
  *   /next/import/?step=N   run one step (used by the page)
  *   /next/import/?refresh=1 clear the page cache only
+ *   /next/import/?reset=1   delete a batch of imported pages, posts, portfolio and media
  */
 export const dynamic = 'force-dynamic'
 
@@ -24,13 +25,17 @@ const refresh = () => {
 const page = (total: number) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Import MMG content</title>
 <style>body{font:16px system-ui;max-width:640px;margin:40px auto;padding:0 16px}button{font-size:16px;padding:10px 20px;background:#ffe300;border:0;cursor:pointer}#log{white-space:pre-wrap;background:#f5f5f5;padding:12px;margin-top:16px;max-height:60vh;overflow:auto}</style></head>
 <body><h1>Import Monster Media Group content</h1><p>${total} steps. Keep this tab open until it says Done.</p>
-<button id="go">Start import</button><div id="log"></div>
+<button id="go">Start import</button> <button id="reset" style="background:#eee">Delete imported content and start again</button><div id="log"></div>
 <script>
 const log=document.getElementById('log');const add=t=>{log.textContent+=t+'\\n';log.scrollTop=log.scrollHeight};
 document.getElementById('go').onclick=async e=>{e.target.disabled=true;
 for(let i=0;i<${total};i++){let ok=false;for(let a=0;a<3&&!ok;a++){try{const r=await fetch('?step='+i,{cache:'no-store'});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);add((i+1)+'/${total} '+j.label);ok=true}catch(err){add('  retrying step '+(i+1)+': '+err.message)}}
 if(!ok){add('Stopped. Reload the page and press Start again: finished steps are skipped.');return}}
 await fetch('?refresh=1',{cache:'no-store'});add('Done. Open the homepage.');};
+document.getElementById('reset').onclick=async e=>{if(!confirm('Delete all pages, posts, portfolio items and images, then import them again?'))return;e.target.disabled=true;
+for(let n=0;n<200;n++){let j;try{const r=await fetch('?reset=1',{cache:'no-store'});j=await r.json();if(!r.ok)throw new Error(j.error||r.status)}catch(err){add('  retrying delete: '+err.message);continue}
+add('Deleted '+j.deleted+', '+j.remaining+' left');if(j.remaining===0){add('All cleared. Importing again...');document.getElementById('go').click();return}}
+add('Stopped. Reload the page and try again.');};
 </script></body></html>`
 
 export async function GET(req: Request) {
@@ -42,6 +47,14 @@ export async function GET(req: Request) {
   if (params.get('refresh') === '1') {
     refresh()
     return Response.json({ refreshed: true })
+  }
+  if (params.get('reset') === '1') {
+    try {
+      return Response.json(await resetBatch(payload))
+    } catch (err) {
+      payload.logger.error(err)
+      return Response.json({ error: (err as Error).message }, { status: 500 })
+    }
   }
   const stepParam = params.get('step')
   if (stepParam === null) {

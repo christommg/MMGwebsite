@@ -74,7 +74,11 @@ const mediaCache = new Map<string, number>()
 async function media(payload: Payload, url: string | undefined, alt = ''): Promise<number | undefined> {
   if (!url) return undefined
   if (mediaCache.has(url)) return mediaCache.get(url)
-  const name = decodeURIComponent(url.split('/').pop()!.split('?')[0])
+  // WordPress reuses file names across months (thumbnail-1.jpg in 2024/04 and 2025/05),
+  // so keep the upload month in the name to stop different images being merged.
+  const base = decodeURIComponent(url.split('/').pop()!.split('?')[0])
+  const month = url.match(/\/uploads\/(\d{4})\/(\d{2})\//)
+  const name = month ? `${month[1]}-${month[2]}-${base}` : base
   const existing = await payload.find({ collection: 'media', where: { filename: { equals: name } }, limit: 1, depth: 0 })
   if (existing.docs[0]) {
     mediaCache.set(url, existing.docs[0].id)
@@ -90,7 +94,7 @@ async function media(payload: Payload, url: string | undefined, alt = ''): Promi
     collection: 'media',
     data: { alt },
     file: { data, mimetype: res.headers.get('content-type') || 'image/jpeg', name, size: data.length },
-    context: ctx,
+    context: { ...ctx },
   })
   mediaCache.set(url, doc.id)
   return doc.id
@@ -198,7 +202,7 @@ async function importPortfolioItem(payload: Payload, p: (typeof content.portfoli
     const id = await media(payload, u, p.title)
     if (id) images.push({ image: id })
   }
-  await payload.create({ collection: 'portfolio', data: { title: p.title, categories: p.categories as never, thumbnail, images, sortOrder: p.sortOrder }, context: ctx })
+  await payload.create({ collection: 'portfolio', data: { title: p.title, categories: p.categories as never, thumbnail, images, sortOrder: p.sortOrder }, context: { ...ctx } })
 }
 
 async function importPage(payload: Payload, page: (typeof content.pages)[number]) {
@@ -219,7 +223,7 @@ async function importPage(payload: Payload, page: (typeof content.pages)[number]
       meta: { title: page.meta.title, description: page.meta.description, noindex: (page.meta as { noindex?: boolean }).noindex },
       _status: 'published',
     } as never,
-    context: ctx,
+    context: { ...ctx },
   })
 }
 
@@ -239,7 +243,7 @@ async function importPost(payload: Payload, p: (typeof posts)[number]) {
       meta: { title: p.metaTitle, description: p.metaDescription, image: heroImage },
       _status: 'published',
     } as never,
-    context: ctx,
+    context: { ...ctx },
   })
 }
 
@@ -259,12 +263,12 @@ async function importGlobals(payload: Payload) {
         custom('Our Thoughts', 'https://blog.monstermediagroup.com/'),
       ],
     } as never,
-    context: ctx,
+    context: { ...ctx },
   })
   await payload.updateGlobal({
     slug: 'footer',
     data: { navItems: [custom('Privacy Policy', '/privacy-policy/')] } as never,
-    context: ctx,
+    context: { ...ctx },
   })
   await payload.updateGlobal({
     slug: 'siteSettings',
@@ -280,7 +284,7 @@ async function importGlobals(payload: Payload) {
       googleMapsUrl: 'https://www.google.com/maps/place/Monster+Media+Group/@10.682075,-61.5290659,21z',
       organisationSchema: content.organisationSchema,
     },
-    context: ctx,
+    context: { ...ctx },
   })
 }
 
@@ -311,8 +315,29 @@ export const importSteps: Step[] = [
 
 export async function clearImported(payload: Payload) {
   for (const collection of ['pages', 'posts', 'portfolio'] as const) {
-    await payload.delete({ collection, where: { id: { exists: true } }, context: ctx })
+    await payload.delete({ collection, where: { id: { exists: true } }, context: { ...ctx } })
   }
+}
+
+/**
+ * Deletes up to `limit` imported documents (pages, posts, portfolio, then media) and
+ * reports how many are left, so a browser can call it repeatedly within request limits.
+ */
+export async function resetBatch(payload: Payload, limit = 25) {
+  let left = limit
+  for (const collection of ['pages', 'posts', 'portfolio', 'media'] as const) {
+    if (left <= 0) break
+    const found = await payload.find({ collection, limit: left, depth: 0, pagination: false })
+    for (const doc of found.docs) {
+      await payload.delete({ collection, id: doc.id, context: { ...ctx } })
+      left--
+    }
+  }
+  mediaCache.clear()
+  let remaining = 0
+  for (const collection of ['pages', 'posts', 'portfolio', 'media'] as const)
+    remaining += (await payload.count({ collection })).totalDocs
+  return { deleted: limit - left, remaining }
 }
 
 /** Runs every step in one go (command line). */
