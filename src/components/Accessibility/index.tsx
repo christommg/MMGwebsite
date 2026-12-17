@@ -42,7 +42,7 @@ const apply = (s: Settings) => {
   for (const t of TOGGLES) c.toggle(`a11y-${t.key}`, s[t.key])
 }
 
-export const a11yBootScript = `try{var s=JSON.parse(localStorage.getItem('${KEY}')||'null');if(s){var c=document.documentElement.classList;if(s.zoom)c.add('a11y-zoom-'+s.zoom);['contrast','grayscale','links','font','spacing','still','cursor'].forEach(function(k){if(s[k])c.add('a11y-'+k)})}}catch(e){}`
+export const a11yBootScript = `document.documentElement.classList.add('js');try{var s=JSON.parse(localStorage.getItem('${KEY}')||'null');if(s){var c=document.documentElement.classList;if(s.zoom)c.add('a11y-zoom-'+s.zoom);['contrast','grayscale','links','font','spacing','still','cursor'].forEach(function(k){if(s[k])c.add('a11y-'+k)})}}catch(e){}`
 
 /** Accessibility toolbar: text size, contrast, monochrome, link highlight, readable font, spacing, motion, cursor. */
 export const AccessibilityWidget: React.FC = () => {

@@ -468,3 +468,22 @@ html.a11y-cursor,
 html.a11y-cursor * {
   cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M3 2l7 19 2.5-7.5L20 11z' fill='%23000' stroke='%23ffe300' stroke-width='1.5'/%3E%3C/svg%3E") 4 2, auto !important;
 }
+
+/* Service page images slide in from the left. Hidden only once JS has run (html.js),
+   so images still show without JavaScript. */
+html.js .slide-in {
+  opacity: 0;
+  transform: translateX(-80px);
+  transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+}
+html.js .slide-in.slide-in-shown {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .slide-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

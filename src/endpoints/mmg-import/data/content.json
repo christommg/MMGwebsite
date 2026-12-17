@@ -609,6 +609,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -621,12 +639,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -637,18 +649,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -749,6 +749,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -761,12 +779,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -777,18 +789,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -901,6 +901,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -913,12 +931,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -929,18 +941,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1024,6 +1024,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1036,12 +1054,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1052,18 +1064,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1134,6 +1134,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1146,12 +1164,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1162,18 +1174,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1253,6 +1253,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1265,12 +1283,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1281,18 +1293,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1370,6 +1370,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1382,12 +1400,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1398,18 +1410,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1484,6 +1484,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1496,12 +1514,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1512,18 +1524,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",
@@ -1594,6 +1594,24 @@
      "type": "serviceIconNav",
      "items": [
       {
+       "label": "Brand Strategy",
+       "link": "/brand-strategy-and-positioning/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
+       "iconAlt": "Brand Strategy icon"
+      },
+      {
+       "label": "Social Media",
+       "link": "/social-media-management/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
+       "iconAlt": "Social Media icon"
+      },
+      {
+       "label": "Digital Advertising",
+       "link": "/digital/",
+       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
+       "iconAlt": "Digital Advertising icon"
+      },
+      {
        "label": "Advertising",
        "link": "/advertising-services/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-advertising.png",
@@ -1606,12 +1624,6 @@
        "iconAlt": "Web Development icon"
       },
       {
-       "label": "Social Media",
-       "link": "/social-media-management/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-social-media.png",
-       "iconAlt": "Social Media icon"
-      },
-      {
        "label": "App Development",
        "link": "/apps/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-app-development.png",
@@ -1622,18 +1634,6 @@
        "link": "/data-science/",
        "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-data-science.png",
        "iconAlt": "Data Science icon"
-      },
-      {
-       "label": "Digital Advertising",
-       "link": "/digital/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-digital-advertising.png",
-       "iconAlt": "Digital Advertising icon"
-      },
-      {
-       "label": "Brand Strategy",
-       "link": "/brand-strategy-and-positioning/",
-       "icon": "https://monstermediagroup.com/wp-content/uploads/2026/12/mmg-icon-brand-strategy.png",
-       "iconAlt": "Brand Strategy icon"
       },
       {
        "label": "PR & Events",

@@ -15,6 +15,7 @@ import type {
 import { Media } from '@/components/Media'
 import RichText from '@/components/RichText'
 import { getMediaUrl } from '@/utilities/getMediaUrl'
+import { SlideIn } from './SlideIn'
 
 const bgUrl = (m?: number | MediaType | null) =>
   m && typeof m === 'object' && m.url ? getMediaUrl(m.sizes?.xlarge?.url || m.url, m.updatedAt) : undefined
@@ -44,10 +45,27 @@ export const PageIntro: React.FC<PageIntroBlock> = ({ anchor, heading, subheadin
     </section>
   )
 
+// Same order as the Our Expertise grid on the homepage
+const SERVICE_ORDER = [
+  '/brand-strategy-and-positioning/',
+  '/social-media-management/',
+  '/digital/',
+  '/advertising-services/',
+  '/web-development/',
+  '/apps/',
+  '/data-science/',
+  '/public-relations-and-event-management/',
+  '/digital-transformation/',
+]
+const rank = (link?: string | null) => {
+  const i = SERVICE_ORDER.indexOf(link || '')
+  return i === -1 ? SERVICE_ORDER.length : i
+}
+
 export const ServiceIconNav: React.FC<ServiceIconNavBlock> = ({ items }) => (
   <nav aria-label="Our services" className="border-b border-black/5 bg-white">
     <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-2 px-4 py-6 sm:gap-5">
-      {(items || []).map((it) => (
+      {[...(items || [])].sort((a, b) => rank(a.link) - rank(b.link)).map((it) => (
         <li key={it.id}>
           <Link
             href={it.link || '#'}
@@ -218,16 +236,13 @@ export const ServiceSection: React.FC<ServiceSectionBlock & { index?: number }> 
   image,
   buttonLabel,
   buttonLink,
-  index = 0,
 }) => (
   <section id={anchor || undefined} className="bg-white">
     <div
       className="mx-auto grid max-w-[1320px] items-center gap-10 px-6 py-14 md:grid-cols-[1fr_2fr]"
     >
       <div>
-        <h2
-          className={`font-heading text-[clamp(1.6rem,2.3vw,2rem)] leading-[1.1] ${index > 0 ? 'font-semibold !text-[#6ec1e4]' : 'font-normal'}`}
-        >
+        <h2 className="font-heading text-[clamp(1.6rem,2.3vw,2rem)] font-normal leading-[1.1]">
           {heading}
         </h2>
         {buttonLabel && buttonLink ? (
@@ -244,7 +259,9 @@ export const ServiceSection: React.FC<ServiceSectionBlock & { index?: number }> 
         ) : null}
       </div>
       {image ? (
-        <Media resource={image} size="(max-width: 768px) 100vw, 66vw" imgClassName="mx-auto h-auto w-full max-w-[820px]" />
+        <SlideIn>
+          <Media resource={image} size="(max-width: 768px) 100vw, 66vw" imgClassName="mx-auto h-auto w-full max-w-[820px]" />
+        </SlideIn>
       ) : null}
     </div>
   </section>
