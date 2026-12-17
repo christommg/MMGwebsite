@@ -3,7 +3,7 @@ import { getPayload } from 'payload'
 
 /**
  * Contact form endpoint. Verifies Cloudflare Turnstile, stores the enquiry in the
- * Enquiries collection and emails it to CONTACT_TO (when SMTP is configured).
+ * Enquiries collection and emails it to CONTACT_TO (when SendGrid or SMTP is configured).
  */
 
 const str = (v: unknown, max = 500) => (typeof v === 'string' ? v.trim().slice(0, max) : '')
@@ -62,7 +62,7 @@ export async function POST(req: Request) {
   await payload.create({ collection: 'enquiries', data: enquiry, overrideAccess: true })
 
   const to = process.env.CONTACT_TO
-  if (to && process.env.SMTP_HOST) {
+  if (to && (process.env.SENDGRID_API_KEY || process.env.SMTP_HOST)) {
     const rows = Object.entries(enquiry)
       .map(([k, v]) => `<tr><th align="left" style="padding:4px 12px 4px 0">${esc(k)}</th><td>${esc(Array.isArray(v) ? v.join(', ') : v).replace(/\n/g, '<br>')}</td></tr>`)
       .join('')
