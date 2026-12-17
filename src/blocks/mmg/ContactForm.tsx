@@ -20,6 +20,23 @@ const field =
   'w-full rounded-xl border border-black/10 bg-[#f5f5f5] px-4 py-3 text-ink outline-none transition focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/40 aria-[invalid=true]:border-brand aria-[invalid=true]:ring-2 aria-[invalid=true]:ring-brand'
 const label = 'mb-1 block font-heading text-xs uppercase tracking-wide text-ink'
 
+// Same order as the service icons; anything else (e.g. Speciality) goes last.
+const INTEREST_ORDER = [
+  'brand strategy',
+  'social media',
+  'digital advertising',
+  'advertising',
+  'web development',
+  'app development',
+  'data science',
+  'pr & events',
+  'digital transformation',
+]
+const interestRank = (l?: string | null) => {
+  const i = INTEREST_ORDER.indexOf((l || '').trim().toLowerCase())
+  return i === -1 ? INTEREST_ORDER.length : i
+}
+
 export const ContactForm: React.FC<ContactFormBlock> = ({
   anchor,
   heading,
@@ -182,7 +199,7 @@ export const ContactForm: React.FC<ContactFormBlock> = ({
             <fieldset className="md:col-span-2">
               <legend className={label}>Areas of interest</legend>
               <div className="mt-2 flex flex-wrap gap-x-6 gap-y-2">
-                {interests.map((it) => (
+                {[...interests].sort((a, b) => interestRank(a.label) - interestRank(b.label)).map((it) => (
                   <label key={it.id} className="flex items-center gap-2 text-sm">
                     <input type="checkbox" name="interests" value={it.label} className="h-4 w-4 accent-black" />
                     {it.label}
