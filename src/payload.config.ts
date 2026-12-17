@@ -77,7 +77,7 @@ export default buildConfig({
   email: process.env.SENDGRID_API_KEY
     ? sendgridAdapter({
         apiKey: process.env.SENDGRID_API_KEY,
-        defaultFromAddress: process.env.EMAIL_FROM || 'noreply@monstermediagroup.com',
+        defaultFromAddress: process.env.EMAIL_FROM || 'noreply@www.monstermediagroup.com',
         defaultFromName: 'Monster Media Group',
       })
     : process.env.SMTP_HOST
