@@ -27,16 +27,16 @@ export const FAQ: React.FC<FAQBlock> = ({ anchor, heading, intro, items }) => {
       <div className="mx-auto max-w-4xl border-t border-[#e6e6e6]">
         {list.map((q) => (
           <details key={q.id} className="group border-b border-[#e6e6e6]">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading text-lg font-medium text-ink [&::-webkit-details-marker]:hidden">
-              <h3 className="font-medium">{q.question}</h3>
-              <span aria-hidden className="text-2xl leading-none text-brand group-open:hidden">
+            <summary className="flex cursor-pointer list-none items-center gap-4 py-5 font-heading text-lg font-medium text-ink [&::-webkit-details-marker]:hidden">
+              <span aria-hidden className="w-6 shrink-0 text-center text-3xl font-bold leading-none text-brand group-open:hidden">
                 +
               </span>
-              <span aria-hidden className="hidden text-2xl leading-none text-brand group-open:inline">
+              <span aria-hidden className="hidden w-6 shrink-0 text-center text-3xl font-bold leading-none text-brand group-open:inline">
                 −
               </span>
+              <h3 className="font-medium">{q.question}</h3>
             </summary>
-            <div className="pb-6 text-base leading-relaxed">
+            <div className="pb-6 pl-10 text-base leading-relaxed">
               {q.answer.split(/\n{2,}/).map((p, i) => (
                 <p key={i} className="mb-3">
                   {p}
