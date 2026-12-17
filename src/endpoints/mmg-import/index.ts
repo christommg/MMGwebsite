@@ -186,74 +186,64 @@ async function buildBlock(payload: Payload, b: Record<string, any>, page: Record
   throw new Error(`Unknown block ${b.type}`)
 }
 
-export async function importMMG(payload: Payload, { force = false } = {}) {
-  const count = await payload.count({ collection: 'pages' })
-  if (count.totalDocs && !force) {
-    throw new Error('Pages already exist. Use force to replace the imported content.')
-  }
-  if (force) {
-    for (const collection of ['pages', 'posts', 'portfolio'] as const) {
-      await payload.delete({ collection, where: { id: { exists: true } }, context: ctx })
-    }
-  }
+const exists = async (payload: Payload, collection: 'pages' | 'posts' | 'portfolio', field: string, value: string) =>
+  (await payload.count({ collection, where: { [field]: { equals: value } } as never })).totalDocs > 0
 
-  // Portfolio
-  for (const p of content.portfolio) {
-    const thumbnail = await media(payload, p.thumbnail, p.title)
-    if (!thumbnail) continue
-    const images = []
-    for (const u of p.images) {
-      const id = await media(payload, u, p.title)
-      if (id) images.push({ image: id })
-    }
-    await payload.create({ collection: 'portfolio', data: { title: p.title, categories: p.categories as never, thumbnail, images, sortOrder: p.sortOrder }, context: ctx })
+async function importPortfolioItem(payload: Payload, p: (typeof content.portfolio)[number]) {
+  if (await exists(payload, 'portfolio', 'title', p.title)) return
+  const thumbnail = await media(payload, p.thumbnail, p.title)
+  if (!thumbnail) return
+  const images = []
+  for (const u of p.images) {
+    const id = await media(payload, u, p.title)
+    if (id) images.push({ image: id })
   }
-  payload.logger.info(`Portfolio: ${content.portfolio.length}`)
+  await payload.create({ collection: 'portfolio', data: { title: p.title, categories: p.categories as never, thumbnail, images, sortOrder: p.sortOrder }, context: ctx })
+}
 
-  // Pages
-  for (const page of content.pages) {
-    const layout = []
-    for (const b of page.layout) {
-      const built = await buildBlock(payload, b, page)
-      layout.push(...(Array.isArray(built) ? built : [built]))
-    }
-    await payload.create({
-      collection: 'pages',
-      data: {
-        title: page.title,
-        slug: page.slug,
-        parentPath: page.parent || undefined,
-        hero: { type: 'none' },
-        layout,
-        meta: { title: page.meta.title, description: page.meta.description, noindex: page.meta.noindex },
-        _status: 'published',
-      } as never,
-      context: ctx,
-    })
-    payload.logger.info(`Page: ${page.slug}`)
+async function importPage(payload: Payload, page: (typeof content.pages)[number]) {
+  if (await exists(payload, 'pages', 'slug', page.slug)) return
+  const layout = []
+  for (const b of page.layout) {
+    const built = await buildBlock(payload, b as never, page as never)
+    layout.push(...(Array.isArray(built) ? built : [built]))
   }
+  await payload.create({
+    collection: 'pages',
+    data: {
+      title: page.title,
+      slug: page.slug,
+      parentPath: (page as { parent?: string }).parent || undefined,
+      hero: { type: 'none' },
+      layout,
+      meta: { title: page.meta.title, description: page.meta.description, noindex: (page.meta as { noindex?: boolean }).noindex },
+      _status: 'published',
+    } as never,
+    context: ctx,
+  })
+}
 
-  // Posts (WordPress HTML → Lexical)
+async function importPost(payload: Payload, p: (typeof posts)[number]) {
+  // by title: some WordPress slugs are reformatted when saved
+  if (await exists(payload, 'posts', 'title', p.title)) return
   const editorConfig = await editorConfigFactory.default({ config: payload.config })
-  for (const p of posts) {
-    const heroImage = await media(payload, p.image, p.imageAlt)
-    await payload.create({
-      collection: 'posts',
-      data: {
-        title: p.title,
-        slug: p.slug,
-        content: convertHTMLToLexical({ editorConfig, html: p.html.replace(/<(\/?)h[56]\b/g, '<$1h4'), JSDOM }),
-        heroImage,
-        publishedAt: new Date(p.date).toISOString(),
-        meta: { title: p.metaTitle, description: p.metaDescription, image: heroImage },
-        _status: 'published',
-      } as never,
-      context: ctx,
-    })
-  }
-  payload.logger.info(`Posts: ${posts.length}`)
+  const heroImage = await media(payload, p.image ?? undefined, p.imageAlt)
+  await payload.create({
+    collection: 'posts',
+    data: {
+      title: p.title,
+      slug: p.slug,
+      content: convertHTMLToLexical({ editorConfig, html: p.html.replace(/<(\/?)h[56]\b/g, '<$1h4'), JSDOM }),
+      heroImage,
+      publishedAt: new Date(p.date).toISOString(),
+      meta: { title: p.metaTitle, description: p.metaDescription, image: heroImage },
+      _status: 'published',
+    } as never,
+    context: ctx,
+  })
+}
 
-  // Header, footer, site settings
+async function importGlobals(payload: Payload) {
   const custom = (label: string, url: string) => ({ link: { type: 'custom', label, url } })
   await payload.updateGlobal({
     slug: 'header',
@@ -292,7 +282,46 @@ export async function importMMG(payload: Payload, { force = false } = {}) {
     },
     context: ctx,
   })
+}
 
+/**
+ * The import as a list of small steps. Each step is short (one page, a few posts or
+ * portfolio items) and safe to repeat: anything already imported is skipped.
+ * This lets hosting with short request limits run it one step per request.
+ */
+type Step = { label: string; run: (payload: Payload) => Promise<void> }
+const chunk = <T,>(arr: T[], n: number) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n))
+
+export const importSteps: Step[] = [
+  ...chunk(content.portfolio, 3).map((items, i) => ({
+    label: `Portfolio ${i * 3 + 1}-${i * 3 + items.length} of ${content.portfolio.length}`,
+    run: async (payload: Payload) => {
+      for (const p of items) await importPortfolioItem(payload, p)
+    },
+  })),
+  ...content.pages.map((page) => ({ label: `Page: ${page.slug}`, run: (payload: Payload) => importPage(payload, page) })),
+  ...chunk(posts, 4).map((items, i) => ({
+    label: `Posts ${i * 4 + 1}-${i * 4 + items.length} of ${posts.length}`,
+    run: async (payload: Payload) => {
+      for (const p of items) await importPost(payload, p)
+    },
+  })),
+  { label: 'Menus and site settings', run: importGlobals },
+]
+
+export async function clearImported(payload: Payload) {
+  for (const collection of ['pages', 'posts', 'portfolio'] as const) {
+    await payload.delete({ collection, where: { id: { exists: true } }, context: ctx })
+  }
+}
+
+/** Runs every step in one go (command line). */
+export async function importMMG(payload: Payload, { force = false } = {}) {
+  if (force) await clearImported(payload)
+  for (const step of importSteps) {
+    await step.run(payload)
+    payload.logger.info(step.label)
+  }
   payload.logger.info('MMG content imported.')
   return { pages: content.pages.length, posts: posts.length, portfolio: content.portfolio.length }
 }
