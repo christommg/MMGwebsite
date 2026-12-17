@@ -40,7 +40,7 @@ export const PortfolioClient: React.FC<{ items: Portfolio[]; categories: string[
             type="button"
             aria-pressed={filter === c}
             onClick={() => setFilter(c)}
-            className={`px-4 py-2 font-heading text-xs uppercase tracking-wide ${filter === c ? 'bg-brand text-black' : 'text-ink hover:bg-panel'}`}
+            className={`border px-1.5 py-0.5 font-heading text-[11px] font-bold uppercase ${filter === c ? 'border-brand text-brand' : 'border-ink text-ink hover:border-brand hover:text-brand'}`}
           >
             {c}
           </button>

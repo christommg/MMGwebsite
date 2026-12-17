@@ -246,14 +246,41 @@ h4 {
   text-transform: uppercase;
   color: var(--color-ink);
   text-align: center;
-  letter-spacing: 0.02em;
+  line-height: 1.5;
 }
 .section-intro {
   max-width: 48rem;
   margin: 1rem auto 0;
   text-align: center;
   font-size: 1.125rem;
-  line-height: 1.7;
+  line-height: 1.4;
+}
+/* Rich text (pages, posts, jobs): grey headings and body like the old theme, never black */
+.prose {
+  --tw-prose-body: var(--color-body);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-lead: var(--color-body);
+  --tw-prose-links: var(--color-ink);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-counters: var(--color-body);
+  --tw-prose-bullets: var(--color-body);
+  --tw-prose-quotes: var(--color-ink);
+  --tw-prose-captions: var(--color-body);
+}
+.prose :where(h1, h2, h3, h4) {
+  font-family: var(--font-heading);
+  font-weight: 400;
+}
+/* Service page copy: Montserrat 13px grey, as on the old service pages */
+.service-body,
+.service-body p {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  line-height: 24px;
+  color: #7a7a7a;
+}
+.service-body p + p {
+  margin-top: 1em;
 }
 /* Yellow "LET'S TALK" button with the sweep-out hover from the old theme */
 .btn-talk {
@@ -269,6 +296,12 @@ h4 {
   overflow: hidden;
   z-index: 0;
   transition: color 0.3s;
+}
+.btn-talk-sm {
+  padding: 0.45rem 0.9rem;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 .btn-talk::before {
   content: '';
@@ -318,4 +351,46 @@ h4 {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Join Our Team: job links shown as black circles, as on the old site */
+.prose:has(> p > a[href^='/join_our_team/']) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  max-width: 1320px;
+  text-align: center;
+}
+.prose:has(> p > a[href^='/join_our_team/']) > p:first-child {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding-inline: max(0px, calc((100% - 52rem) / 2));
+  margin: 0 0 1rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+  line-height: 1.5;
+}
+.prose > p:has(> a[href^='/join_our_team/']) {
+  margin: 0;
+}
+.prose > p > a[href^='/join_our_team/'] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(232px, 80vw);
+  height: min(216px, 75vw);
+  padding: 2rem;
+  border-radius: 50%;
+  background: #000;
+  color: var(--color-brand);
+  font-family: var(--font-heading);
+  font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+.prose > p > a[href^='/join_our_team/']:hover,
+.prose > p > a[href^='/join_our_team/']:focus-visible {
+  background: var(--color-brand);
+  color: #000;
 }

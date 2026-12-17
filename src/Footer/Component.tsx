@@ -13,8 +13,8 @@ export async function Footer() {
   const phone = settings?.phone || ''
 
   return (
-    <footer className="mt-auto border-t border-black/10 bg-white">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 text-sm md:grid-cols-3 md:items-center">
+    <footer className="mt-auto bg-[linear-gradient(120deg,#c19b00_0%,#e6c800_30%,#ffe300_50%,#e6c800_70%,#c19b00_100%)] text-[#3e3e3e]">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 pb-6 pt-10 font-heading text-[13px] font-medium md:grid-cols-3 md:items-center">
         <div className="space-y-2">
           <Link href="/" aria-label="Monster Media Group home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -58,7 +58,7 @@ export async function Footer() {
           ) : null}
         </nav>
       </div>
-      <p className="border-t border-black/10 py-4 text-center text-xs">
+      <p className="pb-8 text-center text-xs font-medium font-heading">
         © {new Date().getFullYear()} {settings?.businessName || 'Monster Media Group'}. All rights reserved.
       </p>
     </footer>

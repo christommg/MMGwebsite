@@ -42,6 +42,9 @@ const getPagesSitemap = unstable_cache(
           })
       : []
 
+    // Code-only pages that have no document in the Pages collection
+    sitemap.push({ loc: `${SITE_URL}/beyond-the-desk/`, lastmod: dateFallback })
+
     return sitemap
   },
   ['pages-sitemap'],

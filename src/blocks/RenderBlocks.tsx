@@ -50,14 +50,16 @@ const generic = {
 
 export const RenderBlocks: React.FC<{ blocks: Page['layout'][0][] }> = ({ blocks }) => {
   if (!blocks?.length) return null
+  let serviceIndex = 0
   return (
     <Fragment>
       {blocks.map((block, index) => {
         const { blockType } = block
         if (blockType in mmg) {
           const Block = mmg[blockType as keyof typeof mmg]
+          const extra = blockType === 'serviceSection' ? { index: serviceIndex++ } : {}
           // @ts-expect-error each block receives its own props
-          return <Block key={block.id || index} {...block} />
+          return <Block key={block.id || index} {...block} {...extra} />
         }
         if (blockType in generic) {
           const Block = generic[blockType as keyof typeof generic]

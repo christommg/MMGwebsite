@@ -11,12 +11,12 @@ export const Logo = ({ className, loading = 'eager', priority = 'high' }: Props)
   /* eslint-disable-next-line @next/next/no-img-element */
   <img
     alt="Monster Media Group"
-    width={166}
-    height={30}
+    width={332}
+    height={60}
     loading={loading}
     fetchPriority={priority}
     decoding="async"
-    className={clsx('h-[30px] w-auto', className)}
+    className={clsx('h-[25px] w-auto min-[1441px]:h-[60px]', className)}
     src="/brand/mmg-logo.webp"
   />
 )

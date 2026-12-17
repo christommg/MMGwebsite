@@ -3,9 +3,8 @@
 import React, { useEffect, useState } from 'react'
 
 import type { TestimonialsBlock } from '@/payload-types'
-import { getMediaUrl } from '@/utilities/getMediaUrl'
 
-export const Testimonials: React.FC<TestimonialsBlock> = ({ heading, background, items }) => {
+export const Testimonials: React.FC<TestimonialsBlock> = ({ heading, items }) => {
   const list = items || []
   const [i, setI] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -18,27 +17,21 @@ export const Testimonials: React.FC<TestimonialsBlock> = ({ heading, background,
   }, [list.length, paused])
 
   if (!list.length) return null
-  const bg =
-    background && typeof background === 'object' && background.url
-      ? getMediaUrl(background.sizes?.xlarge?.url || background.url, background.updatedAt)
-      : undefined
   const t = list[i]
 
   return (
     <section
-      className="relative bg-black bg-cover bg-fixed bg-center px-6 py-20 text-center text-white"
-      style={bg ? { backgroundImage: `url(${bg})` } : undefined}
+      className="relative bg-[#bfbfbf] px-6 py-20 text-center text-white"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      <div className="absolute inset-0 bg-black/60" />
       <div className="relative mx-auto max-w-4xl">
-        {heading ? <h2 className="section-title !text-white">{heading}</h2> : null}
+        {heading ? <h2 className="section-title !text-brand">{heading}</h2> : null}
         <figure className="mt-8 min-h-[220px]" aria-live="polite">
-          <blockquote className="text-lg leading-relaxed text-white/95">“{t.quote}”</blockquote>
+          <blockquote className="text-[15px] leading-relaxed text-white">“{t.quote}”</blockquote>
           <figcaption className="mt-6 font-heading">
             <span className="block font-semibold text-brand">{t.name}</span>
-            {t.role ? <span className="text-sm text-white/85">{t.role}</span> : null}
+            {t.role ? <span className="text-[15px] font-semibold italic text-white">{t.role}</span> : null}
           </figcaption>
         </figure>
         {list.length > 1 ? (

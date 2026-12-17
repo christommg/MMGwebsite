@@ -25,7 +25,7 @@ export const HeroSlider: React.FC<HeroSliderBlock> = ({ slides }) => {
     <section
       aria-roledescription="carousel"
       aria-label="Highlights"
-      className="relative h-[70vh] min-h-[420px] max-h-[760px] overflow-hidden bg-black"
+      className="relative h-[100svh] min-h-[480px] overflow-hidden bg-black"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -48,19 +48,19 @@ export const HeroSlider: React.FC<HeroSliderBlock> = ({ slides }) => {
             imgClassName="object-cover"
             pictureClassName="absolute inset-0"
           />
-          <div className="absolute inset-0 bg-black/25" />
-          <div className="relative mx-auto flex h-full max-w-[1600px] flex-col justify-center px-6 lg:px-12">
-            <p className="font-heading text-[clamp(2.2rem,7vw,6rem)] font-extrabold uppercase leading-none text-white">
+          <div className="absolute inset-0 bg-black/20" />
+          <div className="relative mx-auto flex h-full max-w-[1440px] flex-col justify-center px-6 pb-[8vh] lg:px-10">
+            <p className="font-heading text-[clamp(2.4rem,5.6vw,6.5rem)] font-bold uppercase leading-[1.05] text-white">
               {slide.heading}
             </p>
             {slide.subheading ? (
-              <p className="mt-6 text-[clamp(1.1rem,2vw,1.6rem)] text-white">{slide.subheading}</p>
+              <p className="mt-[clamp(1.5rem,8vh,7rem)] text-[clamp(1.1rem,1.9vw,1.75rem)] text-white">{slide.subheading}</p>
             ) : null}
             {slide.buttonLabel && slide.buttonLink ? (
               <Link
                 href={slide.buttonLink}
                 tabIndex={i === active ? 0 : -1}
-                className="mt-8 w-fit rounded-full bg-black px-8 py-3 font-heading text-sm text-brand transition hover:bg-brand hover:text-black"
+                className="mt-6 w-fit rounded-full bg-black px-10 py-3.5 font-heading text-[15px] text-brand transition hover:bg-brand hover:text-black"
               >
                 {slide.buttonLabel}
               </Link>
@@ -69,7 +69,7 @@ export const HeroSlider: React.FC<HeroSliderBlock> = ({ slides }) => {
         </div>
       ))}
       {count > 1 ? (
-        <div className="absolute bottom-6 left-0 right-0 flex justify-center gap-3">
+        <div className="absolute bottom-[8vh] left-0 right-0 flex justify-center gap-3">
           {slides!.map((s, i) => (
             <button
               key={s.id || i}

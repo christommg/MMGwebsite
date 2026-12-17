@@ -33,11 +33,11 @@ export const SectionHeading: React.FC<{ heading?: string | null; intro?: string 
 export const PageIntro: React.FC<PageIntroBlock> = ({ anchor, heading, subheading, style }) =>
   style === 'small' ? (
     <section id={anchor || undefined} className="px-4 pt-14 text-center">
-      <h1 className="font-heading text-base font-medium uppercase tracking-[2px]">{heading}</h1>
+      <h1 className="font-heading text-[13px] font-medium uppercase tracking-[2px] sm:text-base">{heading}</h1>
     </section>
   ) : (
     <section id={anchor || undefined} className="px-4 pb-6 pt-10 text-center">
-      <h1 className="font-heading text-[clamp(1.8rem,4vw,2.6rem)] font-normal uppercase tracking-wide">
+      <h1 className="font-heading text-[clamp(1.75rem,3vw,2.25rem)] font-normal uppercase leading-tight">
         {heading}
       </h1>
       {subheading ? <p className="section-intro">{subheading}</p> : null}
@@ -73,7 +73,7 @@ export const ExpertiseGrid: React.FC<ExpertiseGridBlock> = ({ anchor, heading, i
       <SectionHeading heading={heading} intro={intro} />
     </div>
     <div className="bg-panel">
-      <ul className="mx-auto grid max-w-6xl gap-x-10 gap-y-14 px-6 py-16 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mx-auto grid max-w-[1320px] gap-x-10 gap-y-16 px-6 py-16 sm:grid-cols-2 lg:grid-cols-3">
         {(items || []).map((it) => {
           const inner = (
             <>
@@ -82,12 +82,12 @@ export const ExpertiseGrid: React.FC<ExpertiseGridBlock> = ({ anchor, heading, i
                   resource={it.icon}
                   alt=""
                   size="200px"
-                  imgClassName="mx-auto h-[150px] w-[150px] transition group-hover:scale-105"
+                  imgClassName="mx-auto h-[150px] w-[150px] transition group-hover:scale-105 lg:h-[200px] lg:w-[200px]"
                 />
               ) : null}
-              <h3 className="mt-6 font-heading text-xl font-semibold uppercase">{it.title}</h3>
-              {it.tagline ? <p className="mt-1 font-heading text-base text-ink">{it.tagline}</p> : null}
-              {it.text ? <p className="mt-3 text-base leading-relaxed">{it.text}</p> : null}
+              <h3 className="mt-6 font-heading text-xl font-normal leading-[1.5] !text-[#666]">{it.title}</h3>
+              {it.tagline ? <p className="mt-3 text-base font-light italic">{it.tagline}</p> : null}
+              {it.text ? <p className="mx-auto mt-6 max-w-[400px] text-sm font-light leading-[1.5]">{it.text}</p> : null}
             </>
           )
           return (
@@ -107,21 +107,20 @@ export const ExpertiseGrid: React.FC<ExpertiseGridBlock> = ({ anchor, heading, i
   </section>
 )
 
-export const QuoteBanner: React.FC<QuoteBannerBlock> = ({ quote, author, role, background }) => (
-  <section
-    className="relative bg-black bg-cover bg-fixed bg-center px-6 py-24 text-center"
-    style={bgUrl(background) ? { backgroundImage: `url(${bgUrl(background)})` } : undefined}
-  >
-    <div className="absolute inset-0 bg-black/55" />
-    <figure className="relative mx-auto max-w-4xl">
-      <blockquote className="font-heading text-[clamp(1.3rem,2.4vw,2rem)] font-light leading-snug text-white">
-        <span aria-hidden className="mr-2 text-5xl leading-none text-brand">
+export const QuoteBanner: React.FC<QuoteBannerBlock> = ({ quote, author, role }) => (
+  <section className="bg-[#bfbfbf] px-6 py-[clamp(5rem,10vw,9rem)] text-center">
+    <figure className="mx-auto max-w-[1000px]">
+      <blockquote className="font-heading text-[clamp(1.35rem,1.8vw,1.75rem)] font-normal leading-snug text-white">
+        <span aria-hidden className="mr-2 align-[-0.1em] font-serif text-[1.6em] font-bold leading-none text-brand">
           “
         </span>
         {quote}
+        <span aria-hidden className="ml-2 align-[-0.1em] font-serif text-[1.6em] font-bold leading-none text-brand">
+          ”
+        </span>
       </blockquote>
       {author ? (
-        <figcaption className="mt-6 text-white/90">
+        <figcaption className="mt-8 text-[17px] font-semibold italic leading-normal text-white">
           — {author}
           {role ? (
             <>
@@ -163,13 +162,25 @@ export const TeamGallery: React.FC<TeamGalleryBlock> = ({ anchor, heading, intro
 export const ProcessSteps: React.FC<ProcessStepsBlock> = ({ anchor, heading, intro, steps }) => (
   <section id={anchor || undefined} className="px-4 py-16">
     <SectionHeading heading={heading} intro={intro} />
-    <ol className="mx-auto grid max-w-6xl gap-8 sm:grid-cols-2 lg:grid-cols-4">
+    <ol className="mx-auto flex max-w-[1500px] flex-wrap justify-center gap-x-10 gap-y-6 xl:gap-x-[5.5rem]">
       {(steps || []).map((s, i) => (
-        <li key={s.id} className="border-t-4 border-brand bg-white p-6 shadow-sm">
-          <span className="font-heading text-sm text-body">{String(i + 1).padStart(2, '0')}</span>
-          <h3 className="mt-1 font-heading text-xl font-semibold uppercase">{s.title}</h3>
-          {s.tagline ? <p className="mt-1 font-heading text-ink">{s.tagline}</p> : null}
-          {s.text ? <p className="mt-3 leading-relaxed">{s.text}</p> : null}
+        <li
+          key={s.id}
+          tabIndex={0}
+          className="group relative flex h-[min(280px,80vw)] w-[min(280px,80vw)] items-center justify-center overflow-hidden rounded-full bg-black p-8 text-center outline-offset-4"
+        >
+          <div className="transition-opacity duration-300 group-hover:opacity-0 group-focus:opacity-0">
+            <span className="sr-only">Step {i + 1}: </span>
+            <h3 className="font-heading text-[clamp(1.4rem,2vw,1.75rem)] font-semibold uppercase leading-none !text-brand">
+              {s.title}
+            </h3>
+            {s.tagline ? <p className="mt-4 text-[17px] italic text-white">{s.tagline}</p> : null}
+          </div>
+          {s.text ? (
+            <p className="absolute inset-0 flex items-center justify-center bg-brand p-10 text-[15px] font-bold leading-snug text-black opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus:opacity-100">
+              {s.text}
+            </p>
+          ) : null}
         </li>
       ))}
     </ol>
@@ -207,18 +218,22 @@ export const ServiceSection: React.FC<ServiceSectionBlock & { index?: number }> 
   heading,
   body,
   image,
-  imagePosition,
   buttonLabel,
   buttonLink,
+  index = 0,
 }) => (
-  <section id={anchor || undefined} className="odd:bg-white even:bg-panel">
+  <section id={anchor || undefined} className="bg-white">
     <div
-      className={`mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 md:grid-cols-2 ${imagePosition === 'left' ? 'md:[&>*:first-child]:order-2' : ''}`}
+      className="mx-auto grid max-w-[1320px] items-center gap-10 px-6 py-14 md:grid-cols-[1fr_2fr]"
     >
       <div>
-        <h2 className="font-heading text-[clamp(1.5rem,2.6vw,2rem)] font-normal leading-tight">{heading}</h2>
+        <h2
+          className={`font-heading text-[clamp(1.6rem,2.3vw,2rem)] leading-[1.1] ${index > 0 ? 'font-semibold !text-[#6ec1e4]' : 'font-normal'}`}
+        >
+          {heading}
+        </h2>
         {buttonLabel && buttonLink ? (
-          <Link href={buttonLink} className="btn-talk mt-5">
+          <Link href={buttonLink} className="btn-talk btn-talk-sm mt-6">
             {buttonLabel}
           </Link>
         ) : null}
@@ -226,12 +241,12 @@ export const ServiceSection: React.FC<ServiceSectionBlock & { index?: number }> 
           <RichText
             data={body}
             enableGutter={false}
-            className="prose-p:text-body mt-6 max-w-none text-[1.05rem] leading-relaxed"
+            className="service-body mt-6 max-w-none"
           />
         ) : null}
       </div>
       {image ? (
-        <Media resource={image} size="(max-width: 768px) 100vw, 50vw" imgClassName="mx-auto h-auto w-full max-w-lg" />
+        <Media resource={image} size="(max-width: 768px) 100vw, 66vw" imgClassName="mx-auto h-auto w-full max-w-[820px]" />
       ) : null}
     </div>
   </section>
