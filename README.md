@@ -37,3 +37,12 @@ npm run seed:mmg          # import the content captured from the WordPress site 
 
 After changing collections or blocks, run `npx payload migrate:create <name>` and commit the
 migration.
+
+## Migrations
+
+Production uses the Garage S3 storage plugin, which adds a `_objectkey` column to `media`.
+Always create migrations with the S3 variables set (dummy values are fine), for example:
+
+    S3_BUCKET=x S3_ENDPOINT=http://localhost:9 S3_ACCESS_KEY_ID=x S3_SECRET_ACCESS_KEY=x npx payload migrate:create <name>
+
+Otherwise the generated migration would drop that column.
