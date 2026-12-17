@@ -12,7 +12,9 @@ export const Testimonials: React.FC<TestimonialsBlock> = ({ heading, items }) =>
   useEffect(() => {
     if (list.length < 2 || paused) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const t = setInterval(() => setI((x) => (x + 1) % list.length), 9000)
+    const t = setInterval(() => {
+      if (!document.documentElement.classList.contains('a11y-still')) setI((x) => (x + 1) % list.length)
+    }, 9000)
     return () => clearInterval(t)
   }, [list.length, paused])
 

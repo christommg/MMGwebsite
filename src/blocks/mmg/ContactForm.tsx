@@ -17,7 +17,7 @@ declare global {
 const SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
 const field =
-  'w-full border border-[#d9d9d9] bg-white px-3 py-2.5 text-ink outline-none focus:border-ink'
+  'w-full rounded-xl border border-black/10 bg-[#f5f5f5] px-4 py-3 text-ink outline-none transition focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/40'
 const label = 'mb-1 block font-heading text-xs uppercase tracking-wide text-ink'
 
 export const ContactForm: React.FC<ContactFormBlock> = ({
@@ -99,11 +99,11 @@ export const ContactForm: React.FC<ContactFormBlock> = ({
     <section id={anchor || undefined} className="bg-panel px-4 py-16" ref={box}>
       <SectionHeading heading={heading} intro={intro} />
       {state === 'done' ? (
-        <p role="status" className="mx-auto max-w-2xl bg-white p-8 text-center text-lg text-ink">
+        <p role="status" className="mx-auto max-w-2xl rounded-2xl bg-white p-8 text-center text-lg text-ink">
           {successMessage}
         </p>
       ) : (
-        <form onSubmit={onSubmit} className="mx-auto grid max-w-4xl gap-5 bg-white p-6 sm:p-10 md:grid-cols-2">
+        <form onSubmit={onSubmit} className="mx-auto grid max-w-4xl gap-5 rounded-2xl bg-white p-6 shadow-sm sm:p-10 md:grid-cols-2">
           <p className="text-sm md:col-span-2">
             Fields marked <span aria-hidden>*</span>
             <span className="sr-only">with an asterisk</span> are required.
@@ -162,7 +162,7 @@ export const ContactForm: React.FC<ContactFormBlock> = ({
             </p>
           ) : null}
           <div className="md:col-span-2">
-            <button type="submit" disabled={state === 'sending'} className="btn-talk disabled:opacity-60">
+            <button type="submit" disabled={state === 'sending'} className="btn-talk rounded-full !px-10 disabled:opacity-60">
               {state === 'sending' ? 'Sending…' : submitLabel || 'Send'}
             </button>
           </div>

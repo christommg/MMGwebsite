@@ -15,7 +15,9 @@ export const HeroSlider: React.FC<HeroSliderBlock> = ({ slides }) => {
   useEffect(() => {
     if (count < 2 || paused) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const t = setInterval(() => setActive((a) => (a + 1) % count), 7000)
+    const t = setInterval(() => {
+      if (!document.documentElement.classList.contains('a11y-still')) setActive((a) => (a + 1) % count)
+    }, 7000)
     return () => clearInterval(t)
   }, [count, paused])
 

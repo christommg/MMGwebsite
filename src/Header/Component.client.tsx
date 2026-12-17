@@ -21,13 +21,13 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
 
   return (
     <header className="sticky top-0 z-40 border-b border-black/10 bg-white">
-      <div className="flex items-center justify-between gap-6 px-4 py-[15px] lg:px-6 min-[1441px]:py-[22px] min-[1441px]:px-8">
+      <div className="flex items-center justify-between gap-6 px-4 py-[15px] xl:px-6 min-[1441px]:py-[22px] min-[1441px]:px-8">
         <Link href="/" aria-label="Monster Media Group home" className="shrink-0">
           <Logo />
         </Link>
         <button
           type="button"
-          className="p-2 lg:hidden"
+          className="p-2 xl:hidden"
           aria-expanded={open}
           aria-controls="primary-menu"
           onClick={() => setOpen((o) => !o)}
@@ -40,14 +40,14 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
         <nav
           id="primary-menu"
           aria-label="Main"
-          className={`${open ? 'flex' : 'hidden'} absolute left-0 right-0 top-full flex-col bg-white px-4 pb-4 shadow-md lg:static lg:flex lg:flex-row lg:flex-nowrap lg:justify-end lg:gap-x-0 lg:p-0 lg:shadow-none`}
+          className={`${open ? 'flex' : 'hidden'} absolute left-0 right-0 top-full flex-col bg-white px-4 pb-4 shadow-md xl:static xl:flex xl:flex-row xl:flex-nowrap xl:justify-end xl:gap-x-0 xl:p-0 xl:shadow-none`}
         >
           {navItems.map(({ link }, i) => (
             <CMSLink
               key={i}
               {...link}
               appearance="inline"
-              className="font-heading whitespace-nowrap py-2 text-[13px] uppercase text-[#515a5f] hover:text-black lg:px-[5px] lg:text-[11.5px] xl:px-[7px] xl:text-[13px] min-[1441px]:px-[10px] min-[1441px]:text-[14px]"
+              className="font-heading whitespace-nowrap py-2 text-[13px] uppercase text-[#515a5f] hover:text-black xl:px-[6px] xl:text-[13px] min-[1441px]:px-[10px] min-[1441px]:text-[14px]"
             />
           ))}
         </nav>

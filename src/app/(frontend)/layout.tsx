@@ -4,6 +4,7 @@ import { Montserrat, Open_Sans } from 'next/font/google'
 import React from 'react'
 
 import { AdminBar } from '@/components/AdminBar'
+import { AccessibilityWidget, a11yBootScript } from '@/components/Accessibility'
 import { ConsentAndAnalytics } from '@/components/Consent'
 import { JsonLd } from '@/components/JsonLd'
 import { Footer } from '@/Footer/Component'
@@ -34,6 +35,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         <link href="/favicon.ico" rel="icon" sizes="32x32" />
         <link href="/brand/favicon.png" rel="apple-touch-icon" />
+        {/* Re-apply saved accessibility settings before first paint */}
+        <script dangerouslySetInnerHTML={{ __html: a11yBootScript }} />
         {settings?.organisationSchema ? <JsonLd data={settings.organisationSchema} /> : null}
       </head>
       <body>
@@ -49,6 +52,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <main id="main">{children}</main>
           <Footer />
         </Providers>
+        <AccessibilityWidget />
         <ConsentAndAnalytics gtmId={process.env.NEXT_PUBLIC_GTM_ID} />
       </body>
     </html>

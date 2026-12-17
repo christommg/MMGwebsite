@@ -164,23 +164,21 @@ export const ProcessSteps: React.FC<ProcessStepsBlock> = ({ anchor, heading, int
     <SectionHeading heading={heading} intro={intro} />
     <ol className="mx-auto flex max-w-[1500px] flex-wrap justify-center gap-x-10 gap-y-6 xl:gap-x-[5.5rem]">
       {(steps || []).map((s, i) => (
-        <li
-          key={s.id}
-          tabIndex={0}
-          className="group relative flex h-[min(280px,80vw)] w-[min(280px,80vw)] items-center justify-center overflow-hidden rounded-full bg-black p-8 text-center outline-offset-4"
-        >
-          <div className="transition-opacity duration-300 group-hover:opacity-0 group-focus:opacity-0">
-            <span className="sr-only">Step {i + 1}: </span>
-            <h3 className="font-heading text-[clamp(1.4rem,2vw,1.75rem)] font-semibold uppercase leading-none !text-brand">
-              {s.title}
-            </h3>
-            {s.tagline ? <p className="mt-4 text-[17px] italic text-white">{s.tagline}</p> : null}
+        <li key={s.id} tabIndex={0} className="flip-card h-[min(280px,80vw)] w-[min(280px,80vw)] rounded-full outline-offset-4">
+          <div className="flip-inner">
+            <div className="flip-face bg-black">
+              <span className="sr-only">Step {i + 1}: </span>
+              <h3 className="font-heading text-[clamp(1.4rem,2vw,1.75rem)] font-semibold uppercase leading-none !text-brand">
+                {s.title}
+              </h3>
+              {s.tagline ? <p className="mt-4 text-[17px] italic text-white">{s.tagline}</p> : null}
+            </div>
+            {s.text ? (
+              <div className="flip-face flip-back bg-brand">
+                <p className="text-[15px] font-bold leading-snug text-black">{s.text}</p>
+              </div>
+            ) : null}
           </div>
-          {s.text ? (
-            <p className="absolute inset-0 flex items-center justify-center bg-brand p-10 text-[15px] font-bold leading-snug text-black opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus:opacity-100">
-              {s.text}
-            </p>
-          ) : null}
         </li>
       ))}
     </ol>
