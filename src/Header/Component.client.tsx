@@ -47,7 +47,7 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
               key={i}
               {...link}
               appearance="inline"
-              className="font-heading whitespace-nowrap py-2 text-[13px] uppercase text-[#515a5f] hover:text-black xl:px-[6px] xl:text-[13px] min-[1441px]:px-[10px] min-[1441px]:text-[14px]"
+              className="font-heading whitespace-nowrap py-2 text-[13px] uppercase text-[#515a5f] transition-colors hover:text-brand focus-visible:text-brand xl:px-[6px] xl:text-[13px] min-[1441px]:px-[10px] min-[1441px]:text-[14px]"
             />
           ))}
         </nav>
