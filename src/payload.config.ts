@@ -24,12 +24,26 @@ import { getServerSideURL } from './utilities/getURL'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
+// The site's own addresses: the configured server URL, the live domain and the test URLs.
+// Extra ones can be added with TRUSTED_ORIGINS (comma-separated).
+const trustedOrigins = [
+  ...new Set(
+    [
+      getServerSideURL(),
+      'https://monstermediagroup.com',
+      'https://www.monstermediagroup.com',
+      'https://new.monstermediagroup.com',
+      'https://silky-cornflowerblue-vulture-89.hostingersite.com',
+      ...(process.env.TRUSTED_ORIGINS || '').split(','),
+    ]
+      .map((o) => o.trim().replace(/\/+$/, ''))
+      .filter(Boolean),
+  ),
+]
+
 export default buildConfig({
   admin: {
-    components: {
-
-
-    },
+    components: {},
     importMap: {
       baseDir: path.resolve(dirname),
     },
@@ -71,7 +85,12 @@ export default buildConfig({
     push: false,
   }),
   collections: [Pages, Posts, Portfolio, Media, Categories, Enquiries, Users],
-  cors: [getServerSideURL()].filter(Boolean),
+  cors: trustedOrigins,
+  // Logged-in (cookie) requests are only accepted from these sites, which blocks
+  // cross-site request forgery against /admin and the API.
+  csrf: trustedOrigins,
+  // The site and admin use the REST API only, so GraphQL (and its playground) is off.
+  graphQL: { disable: true },
   globals: [Header, Footer, SiteSettings],
   // Email goes through SendGrid when SENDGRID_API_KEY is set, otherwise SMTP when SMTP_HOST is set.
   email: process.env.SENDGRID_API_KEY
@@ -82,7 +101,8 @@ export default buildConfig({
       })
     : process.env.SMTP_HOST
       ? nodemailerAdapter({
-          defaultFromAddress: process.env.EMAIL_FROM || process.env.SMTP_FROM || process.env.SMTP_USER || '',
+          defaultFromAddress:
+            process.env.EMAIL_FROM || process.env.SMTP_FROM || process.env.SMTP_USER || '',
           defaultFromName: 'Monster Media Group',
           transportOptions: {
             host: process.env.SMTP_HOST,

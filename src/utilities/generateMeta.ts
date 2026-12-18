@@ -16,7 +16,9 @@ const getImageURL = (image?: Media | Config['db']['defaultIDType'] | null) => {
 
 /** Public path for a page or post. Posts and pages both live at the root, as on WordPress. */
 export const pathFor = (slug?: string | null, parentPath?: string | null) =>
-  !slug || slug === 'home' ? '/' : `/${parentPath ? `${parentPath.replace(/^\/|\/$/g, '')}/` : ''}${slug}/`
+  !slug || slug === 'home'
+    ? '/'
+    : `/${parentPath ? `${parentPath.replace(/^\/|\/$/g, '')}/` : ''}${slug}/`
 
 /**
  * Builds <head> metadata from the SEO tab. The meta title is used exactly as written
@@ -26,7 +28,8 @@ export const generateMeta = async (args: {
   doc: Partial<Page> | Partial<Post> | null
 }): Promise<Metadata> => {
   const { doc } = args
-  const title = doc?.meta?.title || (doc?.title ? `${doc.title} | Monster Media Group` : 'Monster Media Group')
+  const title =
+    doc?.meta?.title || (doc?.title ? `${doc.title} | Monster Media Group` : 'Monster Media Group')
   const description = doc?.meta?.description || undefined
   const path = pathFor(doc?.slug, (doc as Partial<Page> | null)?.parentPath)
   const isPost = Boolean(doc && 'content' in doc)
@@ -35,9 +38,12 @@ export const generateMeta = async (args: {
     title: { absolute: title },
     description,
     alternates: { canonical: path },
-    robots: (doc?.meta as { noindex?: boolean } | undefined)?.noindex
-      ? { index: false, follow: true }
-      : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
+    // Test copies (ALLOW_INDEXING not "true") are noindex as well as blocked in robots.txt.
+    robots:
+      process.env.ALLOW_INDEXING !== 'true' ||
+      (doc?.meta as { noindex?: boolean } | undefined)?.noindex
+        ? { index: false, follow: true }
+        : { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
     openGraph: mergeOpenGraph({
       type: isPost ? 'article' : 'website',
       description: description || '',
