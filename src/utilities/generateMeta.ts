@@ -30,7 +30,12 @@ export const generateMeta = async (args: {
   const { doc } = args
   const title =
     doc?.meta?.title || (doc?.title ? `${doc.title} | Monster Media Group` : 'Monster Media Group')
-  const description = doc?.meta?.description || undefined
+  // Search results show about 155 characters: cut longer descriptions at a word, not mid-word.
+  const rawDescription = doc?.meta?.description?.replace(/\s+/g, ' ').trim() || undefined
+  const description =
+    rawDescription && rawDescription.length > 158
+      ? `${rawDescription.slice(0, rawDescription.lastIndexOf(' ', 155)).replace(/[\s,;:.!-]+$/, '')}…`
+      : rawDescription
   const path = pathFor(doc?.slug, (doc as Partial<Page> | null)?.parentPath)
   const isPost = Boolean(doc && 'content' in doc)
 
