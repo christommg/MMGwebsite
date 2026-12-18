@@ -4,6 +4,7 @@ import { PayloadRedirects } from '@/components/PayloadRedirects'
 import configPromise from '@payload-config'
 import { getPayload } from 'payload'
 import { draftMode } from 'next/headers'
+import Link from 'next/link'
 import React, { cache } from 'react'
 
 import { RenderBlocks } from '@/blocks/RenderBlocks'
@@ -86,8 +87,13 @@ export default async function Page({ params: paramsPromise }: Args) {
           }}
         />
         <PostHero post={post} />
-        <div className="container pt-8">
+        <div className="container pb-20 pt-10">
           <RichText className="mx-auto max-w-[48rem]" data={post.content} enableGutter={false} />
+          <p className="mx-auto mt-12 max-w-[48rem]">
+            <Link href="/beyond-the-desk/" className="btn-talk-sm inline-block rounded-full">
+              ← More from Beyond the Desk
+            </Link>
+          </p>
           {post.relatedPosts && post.relatedPosts.length > 0 && (
             <RelatedPosts
               className="col-span-3 col-start-1 mt-12 max-w-[52rem] grid-rows-[2fr] lg:grid lg:grid-cols-subgrid"

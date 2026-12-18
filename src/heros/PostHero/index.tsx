@@ -1,73 +1,58 @@
-import { formatDateTime } from 'src/utilities/formatDateTime'
+import Link from 'next/link'
 import React from 'react'
 
 import type { Post } from '@/payload-types'
 
 import { Media } from '@/components/Media'
-import { formatAuthors } from '@/utilities/formatAuthors'
 
-export const PostHero: React.FC<{
-  post: Post
-}> = ({ post }) => {
-  const { categories, heroImage, populatedAuthors, publishedAt, title } = post
+const ukDate = (iso: string) =>
+  new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Port_of_Spain' })
 
-  const hasAuthors =
-    populatedAuthors && populatedAuthors.length > 0 && formatAuthors(populatedAuthors) !== ''
+/**
+ * Post header in the same style as the Beyond the Desk page: yellow band with the
+ * category, title and date, then the photo in full (not cropped, no text over it).
+ */
+export const PostHero: React.FC<{ post: Post }> = ({ post }) => {
+  const { categories, heroImage, publishedAt, title } = post
+  const category = categories?.find((c) => typeof c === 'object' && c !== null)
+  const categoryTitle = typeof category === 'object' && category ? category.title : 'Beyond the Desk'
 
   return (
-    <div className="relative -mt-[10.4rem] flex items-end">
-      <div className="container z-10 relative lg:grid lg:grid-cols-[1fr_48rem_1fr] text-white pb-8">
-        <div className="col-start-1 col-span-1 md:col-start-2 md:col-span-2">
-          <div className="uppercase text-sm mb-6">
-            {categories?.map((category, index) => {
-              if (typeof category === 'object' && category !== null) {
-                const { title: categoryTitle } = category
-
-                const titleToUse = categoryTitle || 'Untitled category'
-
-                const isLast = index === categories.length - 1
-
-                return (
-                  <React.Fragment key={index}>
-                    {titleToUse}
-                    {!isLast && <React.Fragment>, &nbsp;</React.Fragment>}
-                  </React.Fragment>
-                )
-              }
-              return null
-            })}
-          </div>
-
-          <div className="">
-            <h1 className="mb-6 text-3xl md:text-5xl lg:text-6xl">{title}</h1>
-          </div>
-
-          <div className="flex flex-col md:flex-row gap-4 md:gap-16">
-            {hasAuthors && (
-              <div className="flex flex-col gap-4">
-                <div className="flex flex-col gap-1">
-                  <p className="text-sm">Author</p>
-
-                  <p>{formatAuthors(populatedAuthors)}</p>
-                </div>
-              </div>
-            )}
-            {publishedAt && (
-              <div className="flex flex-col gap-1">
-                <p className="text-sm">Date Published</p>
-
-                <time dateTime={publishedAt}>{formatDateTime(publishedAt)}</time>
-              </div>
-            )}
-          </div>
-        </div>
-      </div>
-      <div className="min-h-[80vh] select-none">
-        {heroImage && typeof heroImage !== 'string' && (
-          <Media fill priority imgClassName="-z-10 object-cover" resource={heroImage} />
+    <header>
+      <section className="relative overflow-hidden bg-[linear-gradient(120deg,#c19b00_0%,#e6c800_35%,#ffe300_60%)] px-6 pb-24 pt-14 text-center text-[#222]">
+        <Link
+          href="/beyond-the-desk/"
+          className="inline-block rounded-full bg-black px-4 py-1 text-xs font-semibold uppercase tracking-wide text-white hover:text-brand focus-visible:text-brand"
+        >
+          {categoryTitle}
+        </Link>
+        <h1 className="mx-auto mt-6 max-w-4xl font-heading text-[clamp(1.9rem,4vw,3.25rem)] font-medium leading-tight !text-[#222]">
+          {title}
+        </h1>
+        {publishedAt && (
+          <p className="mt-4 font-heading text-sm">
+            <time dateTime={publishedAt}>{ukDate(publishedAt)}</time>
+          </p>
         )}
-        <div className="absolute pointer-events-none left-0 bottom-0 w-full h-1/2 bg-linear-to-t from-black to-transparent" />
-      </div>
-    </div>
+        <svg
+          aria-hidden
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          className="absolute bottom-0 left-0 h-[80px] w-full fill-white"
+        >
+          <path d="M0,120 L0,90 C300,60 520,10 1440,0 L1440,120 Z" />
+        </svg>
+      </section>
+      {heroImage && typeof heroImage === 'object' && (
+        <div className="mx-auto max-w-[900px] px-6 pt-4">
+          <Media
+            priority
+            resource={heroImage}
+            imgClassName="h-auto w-full rounded-sm shadow-[0_2px_10px_rgba(0,0,0,0.12)]"
+            size="(max-width: 900px) 100vw, 900px"
+          />
+        </div>
+      )}
+    </header>
   )
 }
